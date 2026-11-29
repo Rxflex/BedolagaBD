@@ -4,7 +4,7 @@
 
 <!-- Сгенерировано: python _tools/build_indexes.py — правьте документы в docs/, не этот файл -->
 
-**533 переменных** окружения (бот, кабинет, панель, платёжки, инфра) — и где каждая описана.
+**539 переменных** окружения (бот, кабинет, панель, платёжки, инфра) — и где каждая описана.
 
 Буквы: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y)
 
@@ -47,7 +47,7 @@
 | `API_TOKEN` | 1 | [01 › Релизы › Bedolaga Bot (remnawave-bedolaga-telegram-bot…](../docs/01-панели/релизы.md#bedolaga-bot-remnawave-bedolaga-telegram-bot-fr1ngg) |
 | `API_URL` | 6 | [07 › API › 11.4 Bulk-операции через Remnawave REST API](../docs/07-скрипты/api.md#114-bulk-операции-через-remnawave-rest-api) |
 | `APP_PORT` | 4 | [01 › Релизы › Remnawave панель](../docs/01-панели/релизы.md#remnawave-панель) · [01 › Docker-compose › Период 23.08–07.09.2025 — Bedolaga v2.0.x–2.2…](../docs/01-панели/docker-compose.md#период-230807092025--bedolaga-v20x22x-remnawave-21x) · [01 › Docker-compose › Subscription-page (отдельно / 2.4.4 с токеном)](../docs/01-панели/docker-compose.md#subscription-page-отдельно--244-с-токеном) · … |
-| `APP_SECRET` | 6 | [01 › Установка и обновление › Обновление ENV для Remnawave 3.0+](../docs/01-панели/установка-обновление.md#обновление-env-для-remnawave-30-id1037040-id1039553) · [01 › Env-переменные › Remnawave Panel](../docs/01-панели/env.md#remnawave-panel) · [01 › Env-переменные › Период 09–20.08.2026 — Remnawave 3.2.3/3.3.0,…](../docs/01-панели/env.md#период-0920082026--remnawave-323330-bedolaga-v410-geocheck) · … |
+| `APP_SECRET` | 7 | [01 › Установка и обновление › Обновление ENV для Remnawave 3.0+](../docs/01-панели/установка-обновление.md#обновление-env-для-remnawave-30-id1037040-id1039553) · [01 › Env-переменные › Remnawave Panel](../docs/01-панели/env.md#remnawave-panel) · [01 › Env-переменные › Период 09–20.08.2026 — Remnawave 3.2.3/3.3.0,…](../docs/01-панели/env.md#период-0920082026--remnawave-323330-bedolaga-v410-geocheck) · … |
 | `AUTH_TYPE` | 1 | [01 › Ошибки → фиксы › Панель ↔ бот](../docs/01-панели/ошибки-фиксы.md#панель--бот) |
 | `AUTO_FAST_EXIT` | 1 | [02 › Балансеры › Балансеры leastLoad / leastPing](../docs/02-транспорты/балансеры.md#балансеры-leastload--leastping) |
 | `AUTO_PURCHASE_AFTER_TOPUP_ENABLED` | 7 | [01 › Релизы › Bedolaga Bot (remnawave-bedolaga-telegram-bot…](../docs/01-панели/релизы.md#bedolaga-bot-remnawave-bedolaga-telegram-bot-fr1ngg) · [01 › Env-переменные › Период 23.08–07.09.2025 — Bedolaga v2.0.x–2.2…](../docs/01-панели/env.md#период-230807092025--bedolaga-v20x22x-remnawave-21x) · [01 › Env-переменные › Минимальный .env бота (2.9.x канонический)](../docs/01-панели/env.md#минимальный-env-бота-29x-канонический) · … |
@@ -91,19 +91,20 @@
 ## C
 
 <details>
-<summary><b>32 переменных</b></summary>
+<summary><b>33 переменных</b></summary>
 
 | Переменная | Упом. | Где |
 |---|---|---|
 | `CABINET_ALLOWED_ORIGINS` | 6 | [01 › Env-переменные › Период 09.02–13.03.2026 — Bedolaga v3.9–3.32,…](../docs/01-панели/env.md#период-090213032026--bedolaga-v39332-remnawave-26x-remnawave-admin-2x) · [01 › Env-переменные › Кабинет / авторизация](../docs/01-панели/env.md#кабинет--авторизация-id446652-446650-505559-463147-458641-435273-432946) · [01 › Env-переменные › Период 16.05–05.06.2026 — Bedolaga v3.56–3.58…](../docs/01-панели/env.md#период-160505062026--bedolaga-v356358-remnawave-admin-214) · … |
 | `CABINET_BUTTON_STYLE` | 7 | [01 › Релизы › Bedolaga Bot](../docs/01-панели/релизы.md#bedolaga-bot) · [01 › Env-переменные › Период 09.02–13.03.2026 — Bedolaga v3.9–3.32,…](../docs/01-панели/env.md#период-090213032026--bedolaga-v39332-remnawave-26x-remnawave-admin-2x) · [01 › Env-переменные › Период 16.03–06.04.2026 — Remnawave 2.7.x (br…](../docs/01-панели/env.md#период-160306042026--remnawave-27x-breaking-bedolaga-v333345) · … |
 | `CABINET_DOMAIN` | 1 | [01 › Nginx / Caddy › Период 09.02–13.03.2026 — Bedolaga v3.9–3.32,…](../docs/01-панели/reverse-proxy.md#период-090213032026--bedolaga-v39332-remnawave-26x-remnawave-admin-2x) |
-| `CABINET_EMAIL_AUTH_ENABLED` | 1 | [01 › Env-переменные › Прочие env (дословно из чата)](../docs/01-панели/env.md#прочие-env-дословно-из-чата) |
+| `CABINET_EMAIL_AUTH_ENABLED` | 2 | [01 › Env-переменные › Прочие env (дословно из чата)](../docs/01-панели/env.md#прочие-env-дословно-из-чата) · [08 › Сентябрь 2026 › Сентябрь 2026](../docs/08-хронология/2026-09.md#сентябрь-2026) |
 | `CABINET_ENABLED` | 6 | [01 › Env-переменные › Период 09.02–13.03.2026 — Bedolaga v3.9–3.32,…](../docs/01-панели/env.md#период-090213032026--bedolaga-v39332-remnawave-26x-remnawave-admin-2x) · [01 › Env-переменные › Прочие env (дословно из чата)](../docs/01-панели/env.md#прочие-env-дословно-из-чата) · [01 › Env-переменные › Период 16.05–05.06.2026 — Bedolaga v3.56–3.58…](../docs/01-панели/env.md#период-160505062026--bedolaga-v356358-remnawave-admin-214) · … |
 | `CABINET_FOOTER_ENABLED` | 2 | [01 › Релизы › Период 26.06–08.07.2026 — Remnawave 2.8.0, Be…](../docs/01-панели/релизы.md#период-260608072026--remnawave-280-bedolaga-v361362-cabinet-159) · [01 › Env-переменные › Период 26.06–08.07.2026 — Remnawave 2.8.0, Be…](../docs/01-панели/env.md#период-260608072026--remnawave-280-bedolaga-v361362-cabinet-159) |
 | `CABINET_GIFT_ENABLED` | 2 | [01 › Env-переменные › Bedolaga Bot — прочие env-переменные (дословн…](../docs/01-панели/env.md#bedolaga-bot--прочие-env-переменные-дословно-из-заметок) · [08 › Март 2026 › Март 2026](../docs/08-хронология/2026-03.md#март-2026) |
 | `CABINET_JWT_SECRET` | 5 | [01 › Env-переменные › Период 09.02–13.03.2026 — Bedolaga v3.9–3.32,…](../docs/01-панели/env.md#период-090213032026--bedolaga-v39332-remnawave-26x-remnawave-admin-2x) · [01 › Env-переменные › Период 16.03–06.04.2026 — Remnawave 2.7.x (br…](../docs/01-панели/env.md#период-160306042026--remnawave-27x-breaking-bedolaga-v333345) · [01 › Env-переменные › Период 16.05–05.06.2026 — Bedolaga v3.56–3.58…](../docs/01-панели/env.md#период-160505062026--bedolaga-v356358-remnawave-admin-214) · … |
 | `CABINET_LEGAL_CONSENT_PRECHECKED` | 3 | [01 › Релизы › Bedolaga Bot (remnawave-bedolaga-telegram-bot…](../docs/01-панели/релизы.md#bedolaga-bot-remnawave-bedolaga-telegram-bot--кабинет-bedolaga-cabinet) · [01 › Env-переменные › Бот Bedolaga (дословные имена)](../docs/01-панели/env.md#бот-bedolaga-дословные-имена) · [01 › Env-переменные › Кабинет](../docs/01-панели/env.md#кабинет) |
+| `CABINET_LITE_MODE_ENABLED` | 1 | [08 › Сентябрь 2026 › Сентябрь 2026](../docs/08-хронология/2026-09.md#сентябрь-2026) |
 | `CABINET_PORT` | 1 | [01 › Docker-compose › Период 09.02–13.03.2026 — Bedolaga v3.9–3.32,…](../docs/01-панели/docker-compose.md#период-090213032026--bedolaga-v39332-remnawave-26x-remnawave-admin-2x) |
 | `CABINET_REQUIRE_LEGAL_CONSENT` | 6 | [01 › Релизы › Bedolaga Bot (remnawave-bedolaga-telegram-bot…](../docs/01-панели/релизы.md#bedolaga-bot-remnawave-bedolaga-telegram-bot--кабинет-bedolaga-cabinet) · [01 › Env-переменные › Бот Bedolaga (дословные имена)](../docs/01-панели/env.md#бот-bedolaga-дословные-имена) · [01 › Env-переменные › Кабинет](../docs/01-панели/env.md#кабинет) · … |
 | `CABINET_URL` | 9 | [01 › Env-переменные › Период 09.02–13.03.2026 — Bedolaga v3.9–3.32,…](../docs/01-панели/env.md#период-090213032026--bedolaga-v39332-remnawave-26x-remnawave-admin-2x) · [01 › Env-переменные › Период 16.03–06.04.2026 — Remnawave 2.7.x (br…](../docs/01-панели/env.md#период-160306042026--remnawave-27x-breaking-bedolaga-v333345) · [01 › Env-переменные › Прочие env (дословно из чата)](../docs/01-панели/env.md#прочие-env-дословно-из-чата) · … |
@@ -133,7 +134,7 @@
 ## D
 
 <details>
-<summary><b>22 переменных</b></summary>
+<summary><b>23 переменных</b></summary>
 
 | Переменная | Упом. | Где |
 |---|---|---|
@@ -154,6 +155,7 @@
 | `DEVICE_ALIAS_MAX_LENGTH` | 2 | [01 › Релизы › Период 16.05–05.06.2026 — Bedolaga v3.56–3.58…](../docs/01-панели/релизы.md#период-160505062026--bedolaga-v356358-remnawave-admin-214) · [08 › Май 2026 › Май 2026](../docs/08-хронология/2026-05.md#май-2026) |
 | `DEVICE_LIMIT` | 1 | [01 › Env-переменные › Период 23.08–07.09.2025 — Bedolaga v2.0.x–2.2…](../docs/01-панели/env.md#период-230807092025--bedolaga-v20x22x-remnawave-21x) |
 | `DEVICE_SELECTION_ENABLE` | 2 | [01 › Env-переменные › Blacklist / триалы / лимиты](../docs/01-панели/env.md#blacklist--триалы--лимиты-id513772-511104-402475-404025) · [01 › Ошибки → фиксы › Панель ↔ бот](../docs/01-панели/ошибки-фиксы.md#панель--бот) |
+| `DEVICE_SELECTION_ENABLED` | 1 | [08 › Октябрь 2026 › Октябрь 2026](../docs/08-хронология/2026-10.md#октябрь-2026) |
 | `DISABLED_AMOUNT` | 1 | [01 › Env-переменные › Период 23.08–07.09.2025 — Bedolaga v2.0.x–2.2…](../docs/01-панели/env.md#период-230807092025--bedolaga-v20x22x-remnawave-21x) |
 | `DISPLAY_NAME` | 2 | [01 › Env-переменные › Период 23.08–07.09.2025 — Bedolaga v2.0.x–2.2…](../docs/01-панели/env.md#период-230807092025--bedolaga-v20x22x-remnawave-21x) · [01 › Env-переменные › Период 16.03–06.04.2026 — Remnawave 2.7.x (br…](../docs/01-панели/env.md#период-160306042026--remnawave-27x-breaking-bedolaga-v333345) |
 | `DISPLAY_NAME_BANNED_KEYWORDS` | 2 | [01 › Env-переменные › Период 23.08–07.09.2025 — Bedolaga v2.0.x–2.2…](../docs/01-панели/env.md#период-230807092025--bedolaga-v20x22x-remnawave-21x) · [01 › Env-переменные › Платежки (env дословно)](../docs/01-панели/env.md#платежки-env-дословно) |
@@ -186,13 +188,15 @@
 ## F
 
 <details>
-<summary><b>6 переменных</b></summary>
+<summary><b>8 переменных</b></summary>
 
 | Переменная | Упом. | Где |
 |---|---|---|
 | `FAILED_URL` | 2 | [01 › Env-переменные › Период 16.03–06.04.2026 — Remnawave 2.7.x (br…](../docs/01-панели/env.md#период-160306042026--remnawave-27x-breaking-bedolaga-v333345) · [07 › Ошибки → фиксы › Ошибки и их фиксы (самое частое)](../docs/07-скрипты/ошибки-фиксы.md#ошибки-и-их-фиксы-самое-частое) |
 | `FIND_STICKER_ID_BOT` | 1 | [01 › Env-переменные › Локализация / файлы](../docs/01-панели/env.md#локализация--файлы) |
 | `FIXED_TRAFFIC_LIMIT_GB` | 4 | [01 › Релизы › Bedolaga Bot (remnawave-bedolaga-telegram-bot…](../docs/01-панели/релизы.md#bedolaga-bot-remnawave-bedolaga-telegram-bot-fr1ngg) · [01 › Env-переменные › Период 23.08–07.09.2025 — Bedolaga v2.0.x–2.2…](../docs/01-панели/env.md#период-230807092025--bedolaga-v20x22x-remnawave-21x) · [01 › Env-переменные › Пример env подписок](../docs/01-панели/env.md#пример-env-подписок-id38493521042026) · … |
+| `FI_71955` | 1 | [08 › Ноябрь 2026 › Ноябрь 2026](../docs/08-хронология/2026-11.md#ноябрь-2026) |
+| `FI_86226` | 1 | [08 › Ноябрь 2026 › Ноябрь 2026](../docs/08-хронология/2026-11.md#ноябрь-2026) |
 | `FORCE_COLOR` | 1 | [01 › Релизы › Bedolaga Bot](../docs/01-панели/релизы.md#bedolaga-bot) |
 | `FREEKASSA_PAYMENT_SYSTEM_ID` | 3 | [01 › Env-переменные › Платёжные переменные и webhook-пути (это наст…](../docs/01-панели/env.md#платёжные-переменные-и-webhook-пути-это-настройка-бота--включено) · [01 › Ошибки → фиксы › Период 09.02–13.03.2026 — Bedolaga v3.9–3.32,…](../docs/01-панели/ошибки-фиксы.md#период-090213032026--bedolaga-v39332-remnawave-26x-remnawave-admin-2x) · [01 › Ошибки → фиксы › Развёртывание / env](../docs/01-панели/ошибки-фиксы.md#развёртывание--env) |
 | `FREEKASSA_SHOP_ID` | 2 | [01 › Env-переменные › Платёжные переменные и webhook-пути (это наст…](../docs/01-панели/env.md#платёжные-переменные-и-webhook-пути-это-настройка-бота--включено) · [01 › Ошибки → фиксы › Развёртывание / env](../docs/01-панели/ошибки-фиксы.md#развёртывание--env) |
@@ -211,7 +215,7 @@
 | `GIR_SER` | 2 | [04 › Firewall и анти-DDoS › 3.3 Анти-скан скрипт (ban сканеров nmap/zmap)…](../docs/04-сеть-серверы/firewall-ddos.md#33-анти-скан-скрипт-ban-сканеров-nmapzmap--дословно-id469137darkdragonflame07052026) · [08 › Февраль 2026 › Февраль 2026](../docs/08-хронология/2026-02.md#февраль-2026) |
 | `GRACE_ACCESS_EXPIRED_TRAFFIC_GB` | 1 | [01 › Env-переменные › Bedolaga Bot](../docs/01-панели/env.md#bedolaga-bot) |
 | `GRACE_ACCESS_LIMITED_TRAFFIC_GB` | 1 | [01 › Env-переменные › Bedolaga Bot](../docs/01-панели/env.md#bedolaga-bot) |
-| `GRACE_ACCESS_MODE` | 4 | [01 › Установка и обновление › Обновление бота до v4.0.0 (Remnawave 3.0)](../docs/01-панели/установка-обновление.md#обновление-бота-до-v400-remnawave-30-id1032536) · [01 › Env-переменные › Bedolaga Bot](../docs/01-панели/env.md#bedolaga-bot) · [03 › Релизы как вехи › Remnawave 3.0 (Breaking change) · Часть B](../docs/03-обход-тспу/релизы-вехи.md#remnawave-30-breaking-change--часть-b) |
+| `GRACE_ACCESS_MODE` | 5 | [01 › Установка и обновление › Обновление бота до v4.0.0 (Remnawave 3.0)](../docs/01-панели/установка-обновление.md#обновление-бота-до-v400-remnawave-30-id1032536) · [01 › Env-переменные › Bedolaga Bot](../docs/01-панели/env.md#bedolaga-bot) · [03 › Релизы как вехи › Remnawave 3.0 (Breaking change) · Часть B](../docs/03-обход-тспу/релизы-вехи.md#remnawave-30-breaking-change--часть-b) · … |
 
 </details>
 
@@ -257,7 +261,7 @@
 | Переменная | Упом. | Где |
 |---|---|---|
 | `JWT_API_TOKENS_SECRET` | 3 | [01 › Установка и обновление › Обновление ENV для Remnawave 3.0+](../docs/01-панели/установка-обновление.md#обновление-env-для-remnawave-30-id1037040-id1039553) · [01 › Env-переменные › Remnawave Panel](../docs/01-панели/env.md#remnawave-panel) · [08 › Август 2026 › Август 2026](../docs/08-хронология/2026-08.md#август-2026) |
-| `JWT_AUTH_SECRET` | 1 | [08 › Август 2026 › Август 2026](../docs/08-хронология/2026-08.md#август-2026) |
+| `JWT_AUTH_SECRET` | 2 | [08 › Август 2026 › Август 2026](../docs/08-хронология/2026-08.md#август-2026) |
 
 </details>
 
@@ -400,10 +404,11 @@
 ## P
 
 <details>
-<summary><b>44 переменных</b></summary>
+<summary><b>46 переменных</b></summary>
 
 | Переменная | Упом. | Где |
 |---|---|---|
+| `PAGE_FAULT_IN_NONPAGED_AREA` | 2 | [08 › Ноябрь 2026 › Ноябрь 2026](../docs/08-хронология/2026-11.md#ноябрь-2026) |
 | `PAID_SUBSCRIPTION_USER_TAG` | 1 | [01 › Релизы › Bedolaga бот (remnawave-bedolaga-telegram-bot)](../docs/01-панели/релизы.md#bedolaga-бот-remnawave-bedolaga-telegram-bot) |
 | `PAL24_ENABLED` | 1 | [01 › Env-переменные › Период 23.08–07.09.2025 — Bedolaga v2.0.x–2.2…](../docs/01-панели/env.md#период-230807092025--bedolaga-v20x22x-remnawave-21x) |
 | `PANEL_API_KEY` | 2 | [01 › Релизы › Remnawave (панель)](../docs/01-панели/релизы.md#remnawave-панель-1) · [08 › Апрель 2026 › Апрель 2026](../docs/08-хронология/2026-04.md#апрель-2026) |
@@ -444,6 +449,7 @@
 | `PRICE_90_DAYS` | 1 | [01 › Env-переменные › Пример env подписок](../docs/01-панели/env.md#пример-env-подписок-id38493521042026) |
 | `PRICE_PER_DEVICE` | 4 | [01 › Релизы › Bedolaga Bot (remnawave-bedolaga-telegram-bot…](../docs/01-панели/релизы.md#bedolaga-bot-remnawave-bedolaga-telegram-bot-fr1ngg) · [01 › Env-переменные › Период 23.08–07.09.2025 — Bedolaga v2.0.x–2.2…](../docs/01-панели/env.md#период-230807092025--bedolaga-v20x22x-remnawave-21x) · [01 › Env-переменные › Прочие env (дословно из чата)](../docs/01-панели/env.md#прочие-env-дословно-из-чата) · … |
 | `PRICE_TRAFFIC_5` | 1 | [06 › Env и вебхуки › Ценообразование трафика (v2.0.5, )](../docs/06-платёжки/env-вебхуки.md#ценообразование-трафика-v205-id75) |
+| `PROTOCOL_ERROR` | 1 | [08 › Сентябрь 2026 › Сентябрь 2026](../docs/08-хронология/2026-09.md#сентябрь-2026) |
 | `PROVIDER_ACCOUNT_INVALID` | 2 | [01 › Релизы › Bedolaga Bot](../docs/01-панели/релизы.md#bedolaga-bot-2) · [08 › Июнь 2026 › Июнь 2026](../docs/08-хронология/2026-06.md#июнь-2026) |
 | `PROXY_URL` | 9 | [01 › Релизы › Bedolaga Bot (BEDOLAGA-DEV/remnawave-bedolaga…](../docs/01-панели/релизы.md#bedolaga-bot-bedolaga-devremnawave-bedolaga-telegram-bot) · [01 › Env-переменные › Период 16.03–06.04.2026 — Remnawave 2.7.x (br…](../docs/01-панели/env.md#период-160306042026--remnawave-27x-breaking-bedolaga-v333345) · [01 › Env-переменные › Прочие env (дословно из чата)](../docs/01-панели/env.md#прочие-env-дословно-из-чата) · … |
 | `PUBLIC_RU_INBOUND` | 3 | [02 › Shadowsocks / SS-2022 › Shadowsocks, SS-2022, мосты RU→EU](../docs/02-транспорты/shadowsocks.md#shadowsocks-ss-2022-мосты-rueu) · [04 › ТСПУ: серверная часть › ТСПУ и БС: серверная механика](../docs/04-сеть-серверы/тспу-серверное.md#тспу-и-бс-серверная-механика) |
@@ -600,8 +606,8 @@
 | `TRAFFIC_DAILY_CHECK_ENABLED` | 1 | [04 › Мониторинг › Мониторинг](../docs/04-сеть-серверы/мониторинг.md#мониторинг) |
 | `TRAFFIC_DAILY_CHECK_TIME` | 1 | [04 › Мониторинг › Мониторинг](../docs/04-сеть-серверы/мониторинг.md#мониторинг) |
 | `TRAFFIC_DAILY_THRESHOLD_GB` | 1 | [04 › Мониторинг › Мониторинг](../docs/04-сеть-серверы/мониторинг.md#мониторинг) |
-| `TRAFFIC_EXCLUDED_USER_IDS` | 3 | [01 › Установка и обновление › Обновление бота до v4.0.0 (Remnawave 3.0)](../docs/01-панели/установка-обновление.md#обновление-бота-до-v400-remnawave-30-id1032536) · [01 › Env-переменные › Remnawave Panel](../docs/01-панели/env.md#remnawave-panel) · [03 › Релизы как вехи › Remnawave 3.0 (Breaking change) · Часть B](../docs/03-обход-тспу/релизы-вехи.md#remnawave-30-breaking-change--часть-b) |
-| `TRAFFIC_EXCLUDED_USER_UUIDS` | 4 | [01 › Установка и обновление › Обновление бота до v4.0.0 (Remnawave 3.0)](../docs/01-панели/установка-обновление.md#обновление-бота-до-v400-remnawave-30-id1032536) · [01 › Env-переменные › Remnawave Panel](../docs/01-панели/env.md#remnawave-panel) · [03 › Релизы как вехи › Remnawave 3.0 (Breaking change) · Часть B](../docs/03-обход-тспу/релизы-вехи.md#remnawave-30-breaking-change--часть-b) · … |
+| `TRAFFIC_EXCLUDED_USER_IDS` | 5 | [01 › Установка и обновление › Обновление бота до v4.0.0 (Remnawave 3.0)](../docs/01-панели/установка-обновление.md#обновление-бота-до-v400-remnawave-30-id1032536) · [01 › Env-переменные › Remnawave Panel](../docs/01-панели/env.md#remnawave-panel) · [03 › Релизы как вехи › Remnawave 3.0 (Breaking change) · Часть B](../docs/03-обход-тспу/релизы-вехи.md#remnawave-30-breaking-change--часть-b) · … |
+| `TRAFFIC_EXCLUDED_USER_UUIDS` | 6 | [01 › Установка и обновление › Обновление бота до v4.0.0 (Remnawave 3.0)](../docs/01-панели/установка-обновление.md#обновление-бота-до-v400-remnawave-30-id1032536) · [01 › Env-переменные › Remnawave Panel](../docs/01-панели/env.md#remnawave-panel) · [03 › Релизы как вехи › Remnawave 3.0 (Breaking change) · Часть B](../docs/03-обход-тспу/релизы-вехи.md#remnawave-30-breaking-change--часть-b) · … |
 | `TRAFFIC_FAST_CHECK_ENABLED` | 1 | [04 › Мониторинг › Мониторинг](../docs/04-сеть-серверы/мониторинг.md#мониторинг) |
 | `TRAFFIC_FAST_CHECK_INTERVAL_MINUTES` | 1 | [04 › Мониторинг › Мониторинг](../docs/04-сеть-серверы/мониторинг.md#мониторинг) |
 | `TRAFFIC_FAST_CHECK_THRESHOLD_GB` | 1 | [04 › Мониторинг › Мониторинг](../docs/04-сеть-серверы/мониторинг.md#мониторинг) |
