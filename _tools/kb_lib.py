@@ -173,6 +173,9 @@ def month_files():
             m = re.match(r'^(\d{4})-(\d{2})\.md$', name)
             if m:
                 out.append((name, '%s %s' % (MONTH_RU[m.group(2)].capitalize(), m.group(1)), ''))
+    # календарь (build_calendar.py) — первым в разделе, перед месяцами
+    if out and os.path.exists(os.path.join(ROOT, d, 'календарь.md')):
+        out.insert(0, ('календарь.md', 'Календарь', 'все вехи на сетке по дням, месяц за месяцем'))
     return out
 
 
