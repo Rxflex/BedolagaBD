@@ -240,6 +240,8 @@ def docs_index():
 
 
 def main():
+    import build_calendar   # календарь — тоже документ раздела 08, нужен до навигации
+    build_calendar.main()
     secs = sections()
     n_docs = 0
     for j, sec in enumerate(secs):
