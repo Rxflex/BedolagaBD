@@ -1,7 +1,7 @@
 {
  "name": "Чёрный список сообщества Bedolaga",
  "source": "https://t.me/c/2941121338/98424",
- "updated": "2026-12-02",
+ "updated": "2026-12-08",
  "covers_from": "2026-07-31",
  "notice": "Записи — жалобы участников чата, не решение суда и не проверенный факт. Причина пересказана автоматически (LLM) по тексту жалобы, первоисточник — ссылка proof (доступна участникам чата). Ошибки и обжалование — в тот же топик.",
  "categories": {
@@ -16,8 +16,2075 @@
   "other": "иное нарушение",
   "unspecified": "причина не указана (только id/ник)"
  },
- "count": 808,
+ "count": 892,
  "entries": [
+  {
+   "ids": [
+    7011805559
+   ],
+   "usernames": [
+    "kochkodevocka"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "other",
+     "reason": "Накрутил рефералов, слил подписку",
+     "proof": "https://t.me/c/2941121338/98424/1931075"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "other",
+     "reason": "Накрутил рефералов, слил подписку",
+     "proof": "https://t.me/c/2941121338/98424/1931078"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8933824856
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "sharing",
+     "reason": "Шеринг подписки, IP из разных городов",
+     "proof": "https://t.me/c/2941121338/98424/1931610"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7116679879
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "sharing",
+     "reason": "Шеринг подписки, подробностей нет",
+     "proof": "https://t.me/c/2941121338/98424/1932352"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7527255928
+   ],
+   "usernames": [
+    "Offline_64"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "sharing",
+     "reason": "Шеринг, более 200 IP, скриншот не сохранен",
+     "proof": "https://t.me/c/2941121338/98424/1932953"
+    }
+   ]
+  },
+  {
+   "ids": [
+    797326918
+   ],
+   "usernames": [
+    "kosarvsutki"
+   ],
+   "categories": [
+    "other",
+    "threats"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "threats",
+     "reason": "Оскорбительное высказывание в адрес участника",
+     "proof": "https://t.me/c/2941121338/98424/1934104"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1934625"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1934686"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1934691"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "other",
+     "reason": "Предоставлены ключ подписки и скриншот техподдержки",
+     "proof": "https://t.me/c/2941121338/98424/1934723"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "cocisochki"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1934702"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1189616551
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "sharing",
+     "reason": "Шеринг подписки, подробностей нет",
+     "proof": "https://t.me/c/2941121338/98424/1934920"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "Speertty"
+   ],
+   "categories": [
+    "fake_guarantor",
+    "scam"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-08",
+   "reports": [
+    {
+     "date": "2026-12-07",
+     "category": "fake_guarantor",
+     "reason": "Предупреждение о возможном фейк-гаранте",
+     "proof": "https://t.me/c/2941121338/98424/1925719"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1930256"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "scam",
+     "reason": "Указан как скам, подробностей нет",
+     "proof": "https://t.me/c/2941121338/98424/1930492"
+    }
+   ]
+  },
+  {
+   "ids": [
+    18480078
+   ],
+   "usernames": [
+    "xraywtf"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-06",
+   "last": "2026-12-08",
+   "reports": [
+    {
+     "date": "2026-12-06",
+     "category": "sharing",
+     "reason": "Указан за шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1919900"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1934695"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1934697"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9001842787
+   ],
+   "usernames": [
+    "nemojorniyTL"
+   ],
+   "categories": [
+    "other",
+    "scam"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "reports": [
+    {
+     "date": "2026-12-07",
+     "category": "other",
+     "reason": "Слив переписки с гарантом, доказательства на фото",
+     "proof": "https://t.me/c/2941121338/98424/1924727"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "other",
+     "reason": "Повторное заявление, подробности в предыдущем сообщении",
+     "proof": "https://t.me/c/2941121338/98424/1924733"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "scam",
+     "reason": "Получил 15 тыс. рублей, прислал сомнительный чек",
+     "proof": "https://t.me/c/2941121338/98424/1927188"
+    }
+   ]
+  },
+  {
+   "ids": [
+    861337197
+   ],
+   "usernames": [
+    "rozhkovvalerka"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "reports": [
+    {
+     "date": "2026-12-07",
+     "category": "scam",
+     "reason": "Получил деньги за сервер и пропал",
+     "proof": "https://t.me/c/2941121338/98424/1925614"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7358185539
+   ],
+   "usernames": [
+    "XRCERTY"
+   ],
+   "categories": [
+    "spam"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "reports": [
+    {
+     "date": "2026-12-07",
+     "category": "spam",
+     "reason": "Отказался от гаранта, продаёт рекламу",
+     "proof": "https://t.me/c/2941121338/98424/1925727"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1925732"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8378800425
+   ],
+   "usernames": [
+    "pizdabolchikking"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "reports": [
+    {
+     "date": "2026-12-07",
+     "category": "other",
+     "reason": "Вероятно обманывает с подписками",
+     "proof": "https://t.me/c/2941121338/98424/1926836"
+    }
+   ]
+  },
+  {
+   "ids": [
+    803344511
+   ],
+   "usernames": [
+    "L_Konstantinn"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "reports": [
+    {
+     "date": "2026-12-07",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1927818"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1927822"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "other",
+     "reason": "Арендует серверы, пишет жалобы в хостинги, выводит их из строя",
+     "proof": "https://t.me/c/2941121338/98424/1927825"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "sakuzazi"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "reports": [
+    {
+     "date": "2026-12-07",
+     "category": "scam",
+     "reason": "Получил 40$ без гаранта и скрылся",
+     "proof": "https://t.me/c/2941121338/98424/1929092"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8029706082
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-06",
+   "last": "2026-12-07",
+   "reports": [
+    {
+     "date": "2026-12-06",
+     "category": "sharing",
+     "reason": "129 уникальных IP, попытка раздать подписку",
+     "proof": "https://t.me/c/2941121338/98424/1920893"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "sharing",
+     "reason": "Около 1к подключений с уникальных IP",
+     "proof": "https://t.me/c/2941121338/98424/1923020"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5979860592
+   ],
+   "usernames": [
+    "x5med"
+   ],
+   "categories": [
+    "bad_service",
+    "scam",
+    "spam"
+   ],
+   "first": "2026-08-05",
+   "last": "2026-12-07",
+   "reports": [
+    {
+     "date": "2026-08-05",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1047373"
+    },
+    {
+     "date": "2026-09-03",
+     "category": "scam",
+     "reason": "Упоминается в базе скамеров",
+     "proof": "https://t.me/c/2941121338/98424/1242953"
+    },
+    {
+     "date": "2026-09-05",
+     "category": "bad_service",
+     "reason": "Навязывает некачественную рекламу",
+     "proof": "https://t.me/c/2941121338/98424/1254102"
+    },
+    {
+     "date": "2026-10-11",
+     "category": "scam",
+     "reason": "Пытался выманить деньги под видом рекламы",
+     "proof": "https://t.me/c/2941121338/98424/1546247"
+    },
+    {
+     "date": "2026-11-07",
+     "category": "spam",
+     "reason": "Навязчиво предлагал рекламу в чатах",
+     "proof": "https://t.me/c/2941121338/98424/1728456"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "scam",
+     "reason": "Обвинение в скаме без подробностей",
+     "proof": "https://t.me/c/2941121338/98424/1927220"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8471200956
+   ],
+   "usernames": [
+    "shklias"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "reports": [
+    {
+     "date": "2026-12-06",
+     "category": "other",
+     "reason": "Попытка обмана, по сообщению забанены в другом чате",
+     "proof": "https://t.me/c/2941121338/98424/1918491"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "Frinnng"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "reports": [
+    {
+     "date": "2026-12-06",
+     "category": "other",
+     "reason": "Попытка обмана, по сообщению забанены в другом чате",
+     "proof": "https://t.me/c/2941121338/98424/1918491"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8769971436
+   ],
+   "usernames": [],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "reports": [
+    {
+     "date": "2026-12-06",
+     "category": "scam",
+     "reason": "Обманул человека на 120$",
+     "proof": "https://t.me/c/2941121338/98424/1918667"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9112581609
+   ],
+   "usernames": [
+    "pop0vandr2593"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "reports": [
+    {
+     "date": "2026-12-06",
+     "category": "sharing",
+     "reason": "Указан за шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1919669"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8617861106
+   ],
+   "usernames": [
+    "Azik8955"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "reports": [
+    {
+     "date": "2026-12-06",
+     "category": "sharing",
+     "reason": "Старый ключ используют чужие устройства, ключ передан вручную",
+     "proof": "https://t.me/c/2941121338/98424/1920190"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7295746757
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "reports": [
+    {
+     "date": "2026-12-06",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1921551"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6366720186
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1908659"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8438168019
+   ],
+   "usernames": [
+    "ginterGab"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1908834"
+    }
+   ]
+  },
+  {
+   "ids": [
+    972037488
+   ],
+   "usernames": [
+    "arseniitabachuk"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1908834"
+    }
+   ]
+  },
+  {
+   "ids": [
+    956854156
+   ],
+   "usernames": [
+    "fssdvds212"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1908862"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7397460417
+   ],
+   "usernames": [
+    "FinnishGuest"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1908862"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1450394931
+   ],
+   "usernames": [
+    "good_bye16"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1908862"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8865610986
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1908977"
+    }
+   ]
+  },
+  {
+   "ids": [
+    902955977
+   ],
+   "usernames": [
+    "moggane"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Абуз подписок, обход блокировки через твинки",
+     "proof": "https://t.me/c/2941121338/98424/1911920"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1940464447
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Абуз подписок, обход блокировки через твинки",
+     "proof": "https://t.me/c/2941121338/98424/1911920"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7511108902
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Абуз подписок, обход блокировки через твинки",
+     "proof": "https://t.me/c/2941121338/98424/1911920"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "Vvvvvcccccz"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "scam",
+     "reason": "Взял 35$ за тест рекламы, размещение не выполнено",
+     "proof": "https://t.me/c/2941121338/98424/1911929"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7963049056
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Раздача подписки",
+     "proof": "https://t.me/c/2941121338/98424/1912055"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9202673452
+   ],
+   "usernames": [
+    "thefeinbloom"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "other",
+     "reason": "Просьба проверить верификации Claude/Hetzner",
+     "proof": "https://t.me/c/2941121338/98424/1912808"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "rednode_manager"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1913509"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5863006351
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1914379"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1721774867
+   ],
+   "usernames": [
+    "artem_platega"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1915844"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9090887358
+   ],
+   "usernames": [
+    "killerwiz"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1915940"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8734952704
+   ],
+   "usernames": [
+    "akyma",
+    "vermes"
+   ],
+   "categories": [
+    "fake_guarantor",
+    "other",
+    "scam"
+   ],
+   "first": "2026-09-20",
+   "last": "2026-12-05",
+   "reports": [
+    {
+     "date": "2026-09-20",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1359772"
+    },
+    {
+     "date": "2026-09-22",
+     "category": "fake_guarantor",
+     "reason": "Пыталась обмануть, выдавая себя за гаранта",
+     "proof": "https://t.me/c/2941121338/98424/1389989"
+    },
+    {
+     "date": "2026-09-22",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1390057"
+    },
+    {
+     "date": "2026-09-28",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1440778"
+    },
+    {
+     "date": "2026-10-08",
+     "category": "fake_guarantor",
+     "reason": "Скам под видом гаранта; ID аккаунтов совпадают",
+     "proof": "https://t.me/c/2941121338/98424/1522105"
+    },
+    {
+     "date": "2026-10-16",
+     "category": "scam",
+     "reason": "Скам на 600 долларов",
+     "proof": "https://t.me/c/2941121338/98424/1581614"
+    },
+    {
+     "date": "2026-11-04",
+     "category": "other",
+     "reason": "Указано восстановление аккаунта после блокировки",
+     "proof": "https://t.me/c/2941121338/98424/1704093"
+    },
+    {
+     "date": "2026-11-04",
+     "category": "fake_guarantor",
+     "reason": "Указан ID участника схемы с фейковым гарантом",
+     "proof": "https://t.me/c/2941121338/98424/1704875"
+    },
+    {
+     "date": "2026-11-08",
+     "category": "scam",
+     "reason": "Продаёт платных пользователей в бота, создал фейковую группу сделки",
+     "proof": "https://t.me/c/2941121338/98424/1739762"
+    },
+    {
+     "date": "2026-11-10",
+     "category": "fake_guarantor",
+     "reason": "Пропадает после создания группы с гарантом, удаляет переписку",
+     "proof": "https://t.me/c/2941121338/98424/1760838"
+    },
+    {
+     "date": "2026-12-05",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1908587"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7395669931
+   ],
+   "usernames": [
+    "JohnShedlesky"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8978387200
+   ],
+   "usernames": [
+    "haeelo8372"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8199973794
+   ],
+   "usernames": [
+    "boostZIP"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8904525656
+   ],
+   "usernames": [
+    "Alehsandrkay"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8953887166
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7653876995
+   ],
+   "usernames": [
+    "fimchik04"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8627217231
+   ],
+   "usernames": [
+    "Mytytt"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1190546812
+   ],
+   "usernames": [
+    "alexandermunkuev"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9098720013
+   ],
+   "usernames": [
+    "llisuem"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    331699831
+   ],
+   "usernames": [
+    "iithoughtiseenitall"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8915514300
+   ],
+   "usernames": [
+    "fakemink_officiall"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7931252673
+   ],
+   "usernames": [
+    "xiefy2"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8744541963
+   ],
+   "usernames": [
+    "Botsname55"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6861218050
+   ],
+   "usernames": [
+    "IIoezII"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5812742824
+   ],
+   "usernames": [
+    "Boatswain0_0"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1434943046
+   ],
+   "usernames": [
+    "klein_e_085"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    973513370
+   ],
+   "usernames": [
+    "ktoyavoobshetakoy"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [
+    650395201
+   ],
+   "usernames": [
+    "VaIlIerie"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902985"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Крутят триалы с нескольких аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1902999"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "alexandrov_04"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1905074"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1775134057
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Отказ от услуги гаранта",
+     "proof": "https://t.me/c/2941121338/98424/1906482"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "draflol"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1906515"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "aanatoliy_konstantinow"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1906696"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1906701"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "zzzytaF"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1906745"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8416773600
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1907114"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9156931079
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1907125"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6649103997
+   ],
+   "usernames": [
+    "Huisnxohxx"
+   ],
+   "categories": [
+    "other",
+    "sharing"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "other",
+     "reason": "Предупреждение о поведении участника",
+     "proof": "https://t.me/c/2941121338/98424/1907664"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1908305"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8645912252
+   ],
+   "usernames": [
+    "aanatoliy_konstantinov",
+    "aanatoliy_konstantinow"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-11-01",
+   "last": "2026-12-04",
+   "reports": [
+    {
+     "date": "2026-11-01",
+     "category": "scam",
+     "reason": "получил оплату за сервер, сервер не выдан, связь потеряна с 31 октября",
+     "proof": "https://t.me/c/2941121338/98424/1676367"
+    },
+    {
+     "date": "2026-12-04",
+     "category": "scam",
+     "reason": "Скам во ВК, перепродажа аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1906705"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8691259853
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Триалы с интервалом в секунды, выкачка подписки с одного IP",
+     "proof": "https://t.me/c/2941121338/98424/1895381"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8602766777
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Триалы с интервалом в секунды, выкачка подписки с одного IP",
+     "proof": "https://t.me/c/2941121338/98424/1895381"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8957138792
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Триалы с интервалом в секунды, выкачка подписки с одного IP",
+     "proof": "https://t.me/c/2941121338/98424/1895381"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8901675837
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Триалы с интервалом в секунды, выкачка подписки с одного IP",
+     "proof": "https://t.me/c/2941121338/98424/1895381"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8962310071
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Триалы с интервалом в секунды, выкачка подписки с одного IP",
+     "proof": "https://t.me/c/2941121338/98424/1895381"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8717579800
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Триалы с интервалом в секунды, выкачка подписки с одного IP",
+     "proof": "https://t.me/c/2941121338/98424/1895381"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8883217481
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Триалы с интервалом в секунды, выкачка подписки с одного IP",
+     "proof": "https://t.me/c/2941121338/98424/1895381"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8877234147
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Триалы с интервалом в секунды, выкачка подписки с одного IP",
+     "proof": "https://t.me/c/2941121338/98424/1895381"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7952726859
+   ],
+   "usernames": [
+    "wedroser"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "sharing",
+     "reason": "Использует подписку для торрентов, устройства не зафиксированы",
+     "proof": "https://t.me/c/2941121338/98424/1897984"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9027541105
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "sharing",
+     "reason": "25 ГБ трафика за 4 часа после регистрации",
+     "proof": "https://t.me/c/2941121338/98424/1899090"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7452023686
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Накрутка рефералов: 21 реферал за минуту",
+     "proof": "https://t.me/c/2941121338/98424/1899373"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5690573055
+   ],
+   "usernames": [
+    "g00nic"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "other",
+     "reason": "Использование теста, подробностей нет",
+     "proof": "https://t.me/c/2941121338/98424/1899635"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "TWSRV_app"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "scam",
+     "reason": "Купил гайд, сервер не получил, потеряно 8 тыс",
+     "proof": "https://t.me/c/2941121338/98424/1899924"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7574032157
+   ],
+   "usernames": [
+    "toIkopodely"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "category": "scam",
+     "reason": "Взял 2000₽ за рекламу, не выполнил, запросил ещё 2 TON",
+     "proof": "https://t.me/c/2941121338/98424/1901761"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8348485771
+   ],
+   "usernames": [
+    "toncoinflex"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-02",
+   "last": "2026-12-03",
+   "reports": [
+    {
+     "date": "2026-12-02",
+     "category": "scam",
+     "reason": "Взял 30$ за верификацию, не выполнил",
+     "proof": "https://t.me/c/2941121338/98424/1890149"
+    },
+    {
+     "date": "2026-12-03",
+     "category": "scam",
+     "reason": "Скам на верификацию, деньги не вернул",
+     "proof": "https://t.me/c/2941121338/98424/1899148"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "boooiit"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "reports": [
+    {
+     "date": "2026-12-02",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1890115"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8463395341
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "reports": [
+    {
+     "date": "2026-12-02",
+     "category": "other",
+     "reason": "Сканирование портов, из-за которого приходят абузы",
+     "proof": "https://t.me/c/2941121338/98424/1891672"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7340804446
+   ],
+   "usernames": [],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "reports": [
+    {
+     "date": "2026-12-02",
+     "category": "scam",
+     "reason": "Назван скамом, без подробностей",
+     "proof": "https://t.me/c/2941121338/98424/1892768"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "Madican"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "reports": [
+    {
+     "date": "2026-12-02",
+     "category": "sharing",
+     "reason": "Шеринг подписки, 600 ГБ за две недели",
+     "proof": "https://t.me/c/2941121338/98424/1894768"
+    }
+   ]
+  },
   {
    "ids": [
     8887239882
@@ -2933,84 +5000,6 @@
   },
   {
    "ids": [
-    8734952704
-   ],
-   "usernames": [
-    "akyma",
-    "vermes"
-   ],
-   "categories": [
-    "fake_guarantor",
-    "other",
-    "scam"
-   ],
-   "first": "2026-09-20",
-   "last": "2026-11-10",
-   "reports": [
-    {
-     "date": "2026-09-20",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1359772"
-    },
-    {
-     "date": "2026-09-22",
-     "category": "fake_guarantor",
-     "reason": "Пыталась обмануть, выдавая себя за гаранта",
-     "proof": "https://t.me/c/2941121338/98424/1389989"
-    },
-    {
-     "date": "2026-09-22",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1390057"
-    },
-    {
-     "date": "2026-09-28",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1440778"
-    },
-    {
-     "date": "2026-10-08",
-     "category": "fake_guarantor",
-     "reason": "Скам под видом гаранта; ID аккаунтов совпадают",
-     "proof": "https://t.me/c/2941121338/98424/1522105"
-    },
-    {
-     "date": "2026-10-16",
-     "category": "scam",
-     "reason": "Скам на 600 долларов",
-     "proof": "https://t.me/c/2941121338/98424/1581614"
-    },
-    {
-     "date": "2026-11-04",
-     "category": "other",
-     "reason": "Указано восстановление аккаунта после блокировки",
-     "proof": "https://t.me/c/2941121338/98424/1704093"
-    },
-    {
-     "date": "2026-11-04",
-     "category": "fake_guarantor",
-     "reason": "Указан ID участника схемы с фейковым гарантом",
-     "proof": "https://t.me/c/2941121338/98424/1704875"
-    },
-    {
-     "date": "2026-11-08",
-     "category": "scam",
-     "reason": "Продаёт платных пользователей в бота, создал фейковую группу сделки",
-     "proof": "https://t.me/c/2941121338/98424/1739762"
-    },
-    {
-     "date": "2026-11-10",
-     "category": "fake_guarantor",
-     "reason": "Пропадает после создания группы с гарантом, удаляет переписку",
-     "proof": "https://t.me/c/2941121338/98424/1760838"
-    }
-   ]
-  },
-  {
-   "ids": [
     8789538729
    ],
    "usernames": [
@@ -3302,53 +5291,6 @@
      "category": "sharing",
      "reason": "Сливает подписки",
      "proof": "https://t.me/c/2941121338/98424/1732954"
-    }
-   ]
-  },
-  {
-   "ids": [
-    5979860592
-   ],
-   "usernames": [
-    "x5med"
-   ],
-   "categories": [
-    "bad_service",
-    "scam",
-    "spam"
-   ],
-   "first": "2026-08-05",
-   "last": "2026-11-07",
-   "reports": [
-    {
-     "date": "2026-08-05",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1047373"
-    },
-    {
-     "date": "2026-09-03",
-     "category": "scam",
-     "reason": "Упоминается в базе скамеров",
-     "proof": "https://t.me/c/2941121338/98424/1242953"
-    },
-    {
-     "date": "2026-09-05",
-     "category": "bad_service",
-     "reason": "Навязывает некачественную рекламу",
-     "proof": "https://t.me/c/2941121338/98424/1254102"
-    },
-    {
-     "date": "2026-10-11",
-     "category": "scam",
-     "reason": "Пытался выманить деньги под видом рекламы",
-     "proof": "https://t.me/c/2941121338/98424/1546247"
-    },
-    {
-     "date": "2026-11-07",
-     "category": "spam",
-     "reason": "Навязчиво предлагал рекламу в чатах",
-     "proof": "https://t.me/c/2941121338/98424/1728456"
     }
    ]
   },
@@ -3787,27 +5729,6 @@
      "category": "sharing",
      "reason": "Шеринг подписок с более чем 9 тыс. уникальных IP",
      "proof": "https://t.me/c/2941121338/98424/1683992"
-    }
-   ]
-  },
-  {
-   "ids": [
-    8645912252
-   ],
-   "usernames": [
-    "aanatoliy_konstantinov"
-   ],
-   "categories": [
-    "scam"
-   ],
-   "first": "2026-11-01",
-   "last": "2026-11-01",
-   "reports": [
-    {
-     "date": "2026-11-01",
-     "category": "scam",
-     "reason": "получил оплату за сервер, сервер не выдан, связь потеряна с 31 октября",
-     "proof": "https://t.me/c/2941121338/98424/1676367"
     }
    ]
   },
