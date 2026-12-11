@@ -1,7 +1,7 @@
 {
  "name": "Чёрный список сообщества Bedolaga",
  "source": "https://t.me/c/2941121338/98424",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "covers_from": "2026-07-31",
  "notice": "Записи — жалобы участников чата, не решение суда и не проверенный факт. Причина пересказана автоматически (LLM) по тексту жалобы, первоисточник — ссылка proof (доступна участникам чата). Ошибки и обжалование — в тот же топик.",
  "categories": {
@@ -16,8 +16,269 @@
   "other": "иное нарушение",
   "unspecified": "причина не указана (только id/ник)"
  },
- "count": 893,
+ "count": 906,
  "entries": [
+  {
+   "ids": [
+    8347589144
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "category": "sharing",
+     "reason": "Заявлен шеринг подписок",
+     "proof": "https://t.me/c/2941121338/98424/1943360"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9206187992
+   ],
+   "usernames": [],
+   "categories": [
+    "threats"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "category": "threats",
+     "reason": "Оскорбления в адрес указанного пользователя",
+     "proof": "https://t.me/c/2941121338/98424/1943398"
+    },
+    {
+     "date": "2026-12-10",
+     "category": "threats",
+     "reason": "Оскорбления в адрес указанного пользователя",
+     "proof": "https://t.me/c/2941121338/98424/1943635"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1574699973
+   ],
+   "usernames": [
+    "Ch_520"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "category": "sharing",
+     "reason": "Трафик 631.7 ГБ за 24.2 ч, возможна раздача",
+     "proof": "https://t.me/c/2941121338/98424/1944044"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8011317301
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "category": "sharing",
+     "reason": "Заявлен шеринг подписок",
+     "proof": "https://t.me/c/2941121338/98424/1944660"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8737525868
+   ],
+   "usernames": [
+    "sdfdsffsd2"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "category": "sharing",
+     "reason": "Заявлен шеринг подписок у других пользователей",
+     "proof": "https://t.me/c/2941121338/98424/1945006"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "VPN1905_bot"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "category": "sharing",
+     "reason": "Заявлен шеринг подписок у других пользователей",
+     "proof": "https://t.me/c/2941121338/98424/1945006"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "VEXORA_VPS_bot"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "category": "scam",
+     "reason": "Списывали депозиты за VPS и VPN без результата",
+     "proof": "https://t.me/c/2941121338/98424/1945466"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8464756804
+   ],
+   "usernames": [
+    "VEXORA_VPS_support"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "category": "scam",
+     "reason": "Списывали депозиты за VPS и VPN без результата",
+     "proof": "https://t.me/c/2941121338/98424/1945466"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7026475964
+   ],
+   "usernames": [
+    "mmdreza_app"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "category": "scam",
+     "reason": "Списывали депозиты за VPS и VPN без результата",
+     "proof": "https://t.me/c/2941121338/98424/1945466"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7116679879
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "sharing",
+     "reason": "Шеринг подписки, подробностей нет",
+     "proof": "https://t.me/c/2941121338/98424/1932352"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "sharing",
+     "reason": "Указано: шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1941047"
+    },
+    {
+     "date": "2026-12-10",
+     "category": "sharing",
+     "reason": "Заявлен шеринг подписок",
+     "proof": "https://t.me/c/2941121338/98424/1944655"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1600052022
+   ],
+   "usernames": [
+    "Msi3070"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-08-21",
+   "last": "2026-12-10",
+   "reports": [
+    {
+     "date": "2026-08-21",
+     "category": "scam",
+     "reason": "Оплатил SDN Билайн, продавец перестал отвечать",
+     "proof": "https://t.me/c/2941121338/98424/1161956"
+    },
+    {
+     "date": "2026-09-29",
+     "category": "scam",
+     "reason": "Оплата 15 тыс. за IP selectel, услуга не выполнена",
+     "proof": "https://t.me/c/2941121338/98424/1449105"
+    },
+    {
+     "date": "2026-10-12",
+     "category": "scam",
+     "reason": "Оплатил 4500 в крипте, продавец игнорирует два дня",
+     "proof": "https://t.me/c/2941121338/98424/1553772"
+    },
+    {
+     "date": "2026-10-21",
+     "category": "scam",
+     "reason": "Оплатил аккаунт VK Cloud, продавец ушёл в игнор",
+     "proof": "https://t.me/c/2941121338/98424/1615453"
+    },
+    {
+     "date": "2026-12-10",
+     "category": "scam",
+     "reason": "По заявлению автора, кинул многих людей",
+     "proof": "https://t.me/c/2941121338/98424/1946414"
+    }
+   ]
+  },
   {
    "ids": [
     8798410607
@@ -36,6 +297,111 @@
      "category": "sharing",
      "reason": "Указан шеринг подписки, подробностей в сообщении нет",
      "proof": "https://t.me/c/2941121338/98424/1936203"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8714182259
+   ],
+   "usernames": [],
+   "categories": [
+    "fake_guarantor"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "reports": [
+    {
+     "date": "2026-12-09",
+     "category": "fake_guarantor",
+     "reason": "Указан как фейковый гарант",
+     "proof": "https://t.me/c/2941121338/98424/1937060"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "bxvcq"
+   ],
+   "categories": [
+    "chargeback"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "reports": [
+    {
+     "date": "2026-12-09",
+     "category": "chargeback",
+     "reason": "Указано: кидает чарджбек",
+     "proof": "https://t.me/c/2941121338/98424/1937563"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8043493372
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "reports": [
+    {
+     "date": "2026-12-09",
+     "category": "sharing",
+     "reason": "Выкачал 600 ГБ за час через обходы",
+     "proof": "https://t.me/c/2941121338/98424/1938429"
+    }
+   ]
+  },
+  {
+   "ids": [
+    905267033
+   ],
+   "usernames": [
+    "korobkinilya"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "reports": [
+    {
+     "date": "2026-12-09",
+     "category": "scam",
+     "reason": "Перестал отвечать после перевода денег",
+     "proof": "https://t.me/c/2941121338/98424/1941294"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1047584929
+   ],
+   "usernames": [
+    "alexandrov_04"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-09",
+   "reports": [
+    {
+     "date": "2026-12-04",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1905074"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "scam",
+     "reason": "Купил аренду, не вернул деньги после сбоя",
+     "proof": "https://t.me/c/2941121338/98424/1941147"
     }
    ]
   },
@@ -82,25 +448,6 @@
      "category": "sharing",
      "reason": "Шеринг подписки, IP из разных городов",
      "proof": "https://t.me/c/2941121338/98424/1931610"
-    }
-   ]
-  },
-  {
-   "ids": [
-    7116679879
-   ],
-   "usernames": [],
-   "categories": [
-    "sharing"
-   ],
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "reports": [
-    {
-     "date": "2026-12-08",
-     "category": "sharing",
-     "reason": "Шеринг подписки, подробностей нет",
-     "proof": "https://t.me/c/2941121338/98424/1932352"
     }
    ]
   },
@@ -1533,25 +1880,6 @@
      "category": "other",
      "reason": "Крутят триалы с нескольких аккаунтов",
      "proof": "https://t.me/c/2941121338/98424/1902999"
-    }
-   ]
-  },
-  {
-   "ids": [],
-   "usernames": [
-    "alexandrov_04"
-   ],
-   "categories": [
-    "unspecified"
-   ],
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "reports": [
-    {
-     "date": "2026-12-04",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1905074"
     }
    ]
   },
@@ -8333,45 +8661,6 @@
      "category": "scam",
      "reason": "Не возвращена предоплата 60 USDT после подтверждённого возврата",
      "proof": "https://t.me/c/2941121338/98424/1616008"
-    }
-   ]
-  },
-  {
-   "ids": [
-    1600052022
-   ],
-   "usernames": [
-    "Msi3070"
-   ],
-   "categories": [
-    "scam"
-   ],
-   "first": "2026-08-21",
-   "last": "2026-10-21",
-   "reports": [
-    {
-     "date": "2026-08-21",
-     "category": "scam",
-     "reason": "Оплатил SDN Билайн, продавец перестал отвечать",
-     "proof": "https://t.me/c/2941121338/98424/1161956"
-    },
-    {
-     "date": "2026-09-29",
-     "category": "scam",
-     "reason": "Оплата 15 тыс. за IP selectel, услуга не выполнена",
-     "proof": "https://t.me/c/2941121338/98424/1449105"
-    },
-    {
-     "date": "2026-10-12",
-     "category": "scam",
-     "reason": "Оплатил 4500 в крипте, продавец игнорирует два дня",
-     "proof": "https://t.me/c/2941121338/98424/1553772"
-    },
-    {
-     "date": "2026-10-21",
-     "category": "scam",
-     "reason": "Оплатил аккаунт VK Cloud, продавец ушёл в игнор",
-     "proof": "https://t.me/c/2941121338/98424/1615453"
     }
    ]
   },
