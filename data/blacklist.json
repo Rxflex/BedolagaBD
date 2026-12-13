@@ -1,7 +1,7 @@
 {
  "name": "Чёрный список сообщества Bedolaga",
  "source": "https://t.me/c/2941121338/98424",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "covers_from": "2026-07-31",
  "notice": "Записи — жалобы участников чата, не решение суда и не проверенный факт. Причина пересказана автоматически (LLM) по тексту жалобы, первоисточник — ссылка proof (доступна участникам чата). Ошибки и обжалование — в тот же топик.",
  "categories": {
@@ -16,8 +16,191 @@
   "other": "иное нарушение",
   "unspecified": "причина не указана (только id/ник)"
  },
- "count": 906,
+ "count": 913,
  "entries": [
+  {
+   "ids": [
+    6197825892
+   ],
+   "usernames": [
+    "atoo1_FM"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-12",
+   "last": "2026-12-12",
+   "reports": [
+    {
+     "date": "2026-12-12",
+     "category": "scam",
+     "reason": "Указан абуз и обман, подробности не приведены",
+     "proof": "https://t.me/c/2941121338/98424/1953184"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9026040268
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-12",
+   "last": "2026-12-12",
+   "reports": [
+    {
+     "date": "2026-12-12",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1954231"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5630615493
+   ],
+   "usernames": [
+    "Wasteful_Games"
+   ],
+   "categories": [
+    "fake_guarantor"
+   ],
+   "first": "2026-12-12",
+   "last": "2026-12-12",
+   "reports": [
+    {
+     "date": "2026-12-12",
+     "category": "fake_guarantor",
+     "reason": "Утверждается, что не является участником Robert",
+     "proof": "https://t.me/c/2941121338/98424/1954435"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8083805132
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-12",
+   "last": "2026-12-12",
+   "reports": [
+    {
+     "date": "2026-12-12",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1955495"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7385967305
+   ],
+   "usernames": [
+    "Kosa54"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-12",
+   "last": "2026-12-12",
+   "reports": [
+    {
+     "date": "2026-12-12",
+     "category": "sharing",
+     "reason": "Шеринг подписки; указана причастность к боту",
+     "proof": "https://t.me/c/2941121338/98424/1956360"
+    }
+   ]
+  },
+  {
+   "ids": [
+    616224573
+   ],
+   "usernames": [
+    "sheriffbeliever"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-12",
+   "last": "2026-12-12",
+   "reports": [
+    {
+     "date": "2026-12-12",
+     "category": "sharing",
+     "reason": "Указан шеринг подписки без подробностей",
+     "proof": "https://t.me/c/2941121338/98424/1956446"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8989458953
+   ],
+   "usernames": [
+    "aIvaimi"
+   ],
+   "categories": [
+    "fake_guarantor",
+    "scam"
+   ],
+   "first": "2026-10-25",
+   "last": "2026-12-12",
+   "reports": [
+    {
+     "date": "2026-10-25",
+     "category": "fake_guarantor",
+     "reason": "Прислал фейк вместо оригинала, выдавал себя за другого",
+     "proof": "https://t.me/c/2941121338/98424/1635448"
+    },
+    {
+     "date": "2026-10-29",
+     "category": "fake_guarantor",
+     "reason": "назван скам-гарантом; второй аккаунт того же человека",
+     "proof": "https://t.me/c/2941121338/98424/1659953"
+    },
+    {
+     "date": "2026-11-19",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1811359"
+    },
+    {
+     "date": "2026-12-12",
+     "category": "scam",
+     "reason": "Оплаченная услуга не оказана, возвращено на 30% меньше",
+     "proof": "https://t.me/c/2941121338/98424/1954691"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8821246051
+   ],
+   "usernames": [
+    "swaggerex"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "reports": [
+    {
+     "date": "2026-12-11",
+     "category": "scam",
+     "reason": "Пропал после двух недель работы, сумма около 150$",
+     "proof": "https://t.me/c/2941121338/98424/1947459"
+    }
+   ]
+  },
   {
    "ids": [
     8347589144
@@ -4322,39 +4505,6 @@
      "category": "sharing",
      "reason": "Шеринг подписки, без подробностей",
      "proof": "https://t.me/c/2941121338/98424/1813006"
-    }
-   ]
-  },
-  {
-   "ids": [
-    8989458953
-   ],
-   "usernames": [
-    "aIvaimi"
-   ],
-   "categories": [
-    "fake_guarantor"
-   ],
-   "first": "2026-10-25",
-   "last": "2026-11-19",
-   "reports": [
-    {
-     "date": "2026-10-25",
-     "category": "fake_guarantor",
-     "reason": "Прислал фейк вместо оригинала, выдавал себя за другого",
-     "proof": "https://t.me/c/2941121338/98424/1635448"
-    },
-    {
-     "date": "2026-10-29",
-     "category": "fake_guarantor",
-     "reason": "назван скам-гарантом; второй аккаунт того же человека",
-     "proof": "https://t.me/c/2941121338/98424/1659953"
-    },
-    {
-     "date": "2026-11-19",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1811359"
     }
    ]
   },
