@@ -1,7 +1,7 @@
 {
  "name": "Чёрный список сообщества Bedolaga",
  "source": "https://t.me/c/2941121338/98424",
- "updated": "2026-12-13",
+ "updated": "2026-12-18",
  "covers_from": "2026-07-31",
  "notice": "Записи — жалобы участников чата, не решение суда и не проверенный факт. Причина пересказана автоматически (LLM) по тексту жалобы, первоисточник — ссылка proof (доступна участникам чата). Ошибки и обжалование — в тот же топик.",
  "categories": {
@@ -16,8 +16,2619 @@
   "other": "иное нарушение",
   "unspecified": "причина не указана (только id/ник)"
  },
- "count": 913,
+ "count": 1030,
  "entries": [
+  {
+   "ids": [
+    8072916258
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "reports": [
+    {
+     "date": "2026-12-18",
+     "category": "other",
+     "reason": "Аккаунты созданы пачкой, общий HWID и IP",
+     "proof": "https://t.me/c/2941121338/98424/1987773"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8306947481
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "reports": [
+    {
+     "date": "2026-12-18",
+     "category": "other",
+     "reason": "Аккаунты созданы пачкой, общий HWID и IP",
+     "proof": "https://t.me/c/2941121338/98424/1987773"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5443689637
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "reports": [
+    {
+     "date": "2026-12-18",
+     "category": "other",
+     "reason": "Аккаунты созданы пачкой, общий HWID и IP",
+     "proof": "https://t.me/c/2941121338/98424/1987773"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8472323424
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "reports": [
+    {
+     "date": "2026-12-18",
+     "category": "other",
+     "reason": "Аккаунты созданы пачкой, общий HWID и IP",
+     "proof": "https://t.me/c/2941121338/98424/1987773"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8443892063
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "reports": [
+    {
+     "date": "2026-12-18",
+     "category": "other",
+     "reason": "Аккаунты созданы пачкой, общий HWID и IP",
+     "proof": "https://t.me/c/2941121338/98424/1987773"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8994395922
+   ],
+   "usernames": [
+    "markolius666"
+   ],
+   "categories": [
+    "bad_service"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1983050"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "bad_service",
+     "reason": "Оплатил 14$ за продление; после блокировки IP возврат не выполнен",
+     "proof": "https://t.me/c/2941121338/98424/1987359"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1054490667
+   ],
+   "usernames": [],
+   "categories": [
+    "bad_service"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "bad_service",
+     "reason": "Сервис не работает, пользовался только триалом; автор называет сервис мошенническим",
+     "proof": "https://t.me/c/2941121338/98424/1982755"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "sameowner"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1983050"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5596744675
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1983719"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "antongulyev"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1984527"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "o3amfeels"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1985655"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8864451188
+   ],
+   "usernames": [
+    "leohate"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "scam",
+     "reason": "Оплата 3250 USDT за продвижение; работа остановлена, возврата нет",
+     "proof": "https://t.me/c/2941121338/98424/1986298"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6361122320
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "other",
+     "reason": "Четыре аккаунта разом активировали триал и спарсили подписку",
+     "proof": "https://t.me/c/2941121338/98424/1986366"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7151700846
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "other",
+     "reason": "Четыре аккаунта разом активировали триал и спарсили подписку",
+     "proof": "https://t.me/c/2941121338/98424/1986366"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9227463539
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "other",
+     "reason": "Четыре аккаунта разом активировали триал и спарсили подписку",
+     "proof": "https://t.me/c/2941121338/98424/1986366"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6663279181
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "other",
+     "reason": "Четыре аккаунта разом активировали триал и спарсили подписку",
+     "proof": "https://t.me/c/2941121338/98424/1986366"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7229212872
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "sharing",
+     "reason": "Шеринг подписки по репозиторию",
+     "proof": "https://t.me/c/2941121338/98424/1987048"
+    },
+    {
+     "date": "2026-12-17",
+     "category": "sharing",
+     "reason": "Шеринг подписки; указаны подсети прокси-провайдеров",
+     "proof": "https://t.me/c/2941121338/98424/1987055"
+    }
+   ]
+  },
+  {
+   "ids": [
+    919623746
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "sharing",
+     "reason": "Шеринг подписки; указаны подсети прокси-провайдеров",
+     "proof": "https://t.me/c/2941121338/98424/1987055"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1272269765
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-17",
+     "category": "sharing",
+     "reason": "Шеринг подписки; указаны подсети прокси-провайдеров",
+     "proof": "https://t.me/c/2941121338/98424/1987055"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8207999407
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    },
+    {
+     "date": "2026-12-17",
+     "category": "sharing",
+     "reason": "Шеринг подписки; указаны подсети прокси-провайдеров",
+     "proof": "https://t.me/c/2941121338/98424/1987055"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1203314109
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    },
+    {
+     "date": "2026-12-17",
+     "category": "sharing",
+     "reason": "Указан шеринг подписки, без подробностей",
+     "proof": "https://t.me/c/2941121338/98424/1985745"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7011805559
+   ],
+   "usernames": [
+    "kochkodevocka"
+   ],
+   "categories": [
+    "other",
+    "sharing"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "other",
+     "reason": "Накрутил рефералов, слил подписку",
+     "proof": "https://t.me/c/2941121338/98424/1931075"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "other",
+     "reason": "Накрутил рефералов, слил подписку",
+     "proof": "https://t.me/c/2941121338/98424/1931078"
+    },
+    {
+     "date": "2026-12-17",
+     "category": "sharing",
+     "reason": "Шеринг подписки; указаны подсети прокси-провайдеров",
+     "proof": "https://t.me/c/2941121338/98424/1987055"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8906564317
+   ],
+   "usernames": [
+    "flotaown"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-11-21",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-11-21",
+     "category": "scam",
+     "reason": "Скам по схеме CPA-трафика",
+     "proof": "https://t.me/c/2941121338/98424/1822497"
+    },
+    {
+     "date": "2026-12-17",
+     "category": "scam",
+     "reason": "Оплата 3250 USDT за продвижение; работа остановлена, возврата нет",
+     "proof": "https://t.me/c/2941121338/98424/1986298"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8518106358
+   ],
+   "usernames": [
+    "whenbiosi"
+   ],
+   "categories": [
+    "other",
+    "scam"
+   ],
+   "first": "2026-09-24",
+   "last": "2026-12-17",
+   "reports": [
+    {
+     "date": "2026-09-24",
+     "category": "other",
+     "reason": "Ходит по саппортам и личным сообщениям",
+     "proof": "https://t.me/c/2941121338/98424/1405072"
+    },
+    {
+     "date": "2026-12-17",
+     "category": "scam",
+     "reason": "Не передал кошелёк; мошенничество через рекламу",
+     "proof": "https://t.me/c/2941121338/98424/1982767"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7521097790
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-16",
+     "category": "sharing",
+     "reason": "Перепродаёт подписку через свой сервис",
+     "proof": "https://t.me/c/2941121338/98424/1980197"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8698523754
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-16",
+     "category": "sharing",
+     "reason": "Триал 7 дней, шеринг; сработал антифрод: несколько аккаунтов зарегистрированы с одного IP в одно время",
+     "proof": "https://t.me/c/2941121338/98424/1980409"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6719255723
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-16",
+     "category": "sharing",
+     "reason": "Шерит подписку, за ночь израсходован терабайт трафика",
+     "proof": "https://t.me/c/2941121338/98424/1980924"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8760820565
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-16",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1981545"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "NN703"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-16",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1981545"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6681784614
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-16",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1981587"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8451080398
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    },
+    {
+     "date": "2026-12-16",
+     "category": "sharing",
+     "reason": "Триал 7 дней, шеринг; сработал антифрод: несколько аккаунтов зарегистрированы с одного IP в одно время",
+     "proof": "https://t.me/c/2941121338/98424/1980409"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8413031457
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    },
+    {
+     "date": "2026-12-16",
+     "category": "sharing",
+     "reason": "Триал 7 дней, шеринг; сработал антифрод: несколько аккаунтов зарегистрированы с одного IP в одно время",
+     "proof": "https://t.me/c/2941121338/98424/1980409"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1715807228
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    },
+    {
+     "date": "2026-12-16",
+     "category": "sharing",
+     "reason": "Триал 7 дней, шеринг; сработал антифрод: несколько аккаунтов зарегистрированы с одного IP в одно время",
+     "proof": "https://t.me/c/2941121338/98424/1980409"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6228364628
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    },
+    {
+     "date": "2026-12-16",
+     "category": "sharing",
+     "reason": "Триал 7 дней, шеринг; сработал антифрод: несколько аккаунтов зарегистрированы с одного IP в одно время",
+     "proof": "https://t.me/c/2941121338/98424/1980409"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5088235441
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    },
+    {
+     "date": "2026-12-16",
+     "category": "sharing",
+     "reason": "Триал 7 дней, шеринг; сработал антифрод: несколько аккаунтов зарегистрированы с одного IP в одно время",
+     "proof": "https://t.me/c/2941121338/98424/1980409"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7527255928
+   ],
+   "usernames": [
+    "Offline_64"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-16",
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "category": "sharing",
+     "reason": "Шеринг, более 200 IP, скриншот не сохранен",
+     "proof": "https://t.me/c/2941121338/98424/1932953"
+    },
+    {
+     "date": "2026-12-16",
+     "category": "sharing",
+     "reason": "Триал 7 дней, шеринг; сработал антифрод: несколько аккаунтов зарегистрированы с одного IP в одно время",
+     "proof": "https://t.me/c/2941121338/98424/1980409"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "Komdigitale"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "reports": [
+    {
+     "date": "2026-12-15",
+     "category": "other",
+     "reason": "Предлагает фейковые монеты (токены)",
+     "proof": "https://t.me/c/2941121338/98424/1971936"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "Ip_supply"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "reports": [
+    {
+     "date": "2026-12-15",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1972160"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8791555387
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "reports": [
+    {
+     "date": "2026-12-15",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1973385"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "bdestroyall"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "reports": [
+    {
+     "date": "2026-12-15",
+     "category": "other",
+     "reason": "Неадекватное общение с администратором другого чата и сайта",
+     "proof": "https://t.me/c/2941121338/98424/1975580"
+    },
+    {
+     "date": "2026-12-15",
+     "category": "other",
+     "reason": "Неадекватное общение с администратором другого чата и сайта",
+     "proof": "https://t.me/c/2941121338/98424/1975586"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8734952704
+   ],
+   "usernames": [
+    "akyma",
+    "vermes"
+   ],
+   "categories": [
+    "fake_guarantor",
+    "other",
+    "scam",
+    "threats"
+   ],
+   "first": "2026-09-20",
+   "last": "2026-12-15",
+   "reports": [
+    {
+     "date": "2026-09-20",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1359772"
+    },
+    {
+     "date": "2026-09-22",
+     "category": "fake_guarantor",
+     "reason": "Пыталась обмануть, выдавая себя за гаранта",
+     "proof": "https://t.me/c/2941121338/98424/1389989"
+    },
+    {
+     "date": "2026-09-22",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1390057"
+    },
+    {
+     "date": "2026-09-28",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1440778"
+    },
+    {
+     "date": "2026-10-08",
+     "category": "fake_guarantor",
+     "reason": "Скам под видом гаранта; ID аккаунтов совпадают",
+     "proof": "https://t.me/c/2941121338/98424/1522105"
+    },
+    {
+     "date": "2026-10-16",
+     "category": "scam",
+     "reason": "Скам на 600 долларов",
+     "proof": "https://t.me/c/2941121338/98424/1581614"
+    },
+    {
+     "date": "2026-11-04",
+     "category": "other",
+     "reason": "Указано восстановление аккаунта после блокировки",
+     "proof": "https://t.me/c/2941121338/98424/1704093"
+    },
+    {
+     "date": "2026-11-04",
+     "category": "fake_guarantor",
+     "reason": "Указан ID участника схемы с фейковым гарантом",
+     "proof": "https://t.me/c/2941121338/98424/1704875"
+    },
+    {
+     "date": "2026-11-08",
+     "category": "scam",
+     "reason": "Продаёт платных пользователей в бота, создал фейковую группу сделки",
+     "proof": "https://t.me/c/2941121338/98424/1739762"
+    },
+    {
+     "date": "2026-11-10",
+     "category": "fake_guarantor",
+     "reason": "Пропадает после создания группы с гарантом, удаляет переписку",
+     "proof": "https://t.me/c/2941121338/98424/1760838"
+    },
+    {
+     "date": "2026-12-05",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1908587"
+    },
+    {
+     "date": "2026-12-15",
+     "category": "fake_guarantor",
+     "reason": "Назван фейковым гарантом",
+     "proof": "https://t.me/c/2941121338/98424/1973742"
+    },
+    {
+     "date": "2026-12-15",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1973743"
+    },
+    {
+     "date": "2026-12-15",
+     "category": "other",
+     "reason": "Указано «плотный ворк», детали не приведены",
+     "proof": "https://t.me/c/2941121338/98424/1973749"
+    },
+    {
+     "date": "2026-12-15",
+     "category": "threats",
+     "reason": "Оскорбление без описания нарушения",
+     "proof": "https://t.me/c/2941121338/98424/1973750"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "astravpsbot"
+   ],
+   "categories": [
+    "bad_service"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "bad_service",
+     "reason": "Удалил сервер без согласия, восстановить отказался",
+     "proof": "https://t.me/c/2941121338/98424/1965504"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9047932141
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6825759691
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9281811031
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8739803863
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7788298621
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8485199993
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9153590019
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8583646345
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6207796677
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9297072560
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7361937347
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8930780908
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9156289655
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9276812046
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7964563526
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9017015329
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8705445334
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9297927211
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8366710255
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8883517587
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9155175186
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6867440444
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8355017105
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1717468640
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9037091297
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8614854276
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9078957651
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8177624041
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8906463130
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7009399485
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1235806283
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5194717181
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8963180406
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6351453375
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9079961199
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8851154620
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8847632371
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8962363351
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6113600159
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6426374880
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9284679111
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5583379511
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "aristotel293d"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "scam",
+     "reason": "Скам через подставного гаранта; доказательства обещаны",
+     "proof": "https://t.me/c/2941121338/98424/1966901"
+    },
+    {
+     "date": "2026-12-14",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1967105"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "weem1r0"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "scam",
+     "reason": "Скам через подставного гаранта; доказательства обещаны",
+     "proof": "https://t.me/c/2941121338/98424/1966901"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5025704248
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Брутфорс-атаки с сервера, по жалобе хостера",
+     "proof": "https://t.me/c/2941121338/98424/1967426"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6727945275
+   ],
+   "usernames": [
+    "Anzhuq"
+   ],
+   "categories": [
+    "threats"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "threats",
+     "reason": "Обход антиабуз-системы, угрозы в адрес участника",
+     "proof": "https://t.me/c/2941121338/98424/1968945"
+    },
+    {
+     "date": "2026-12-14",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1968972"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5671211140
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1970562"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6964228282
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7795218810
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6589992550
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    2122598922
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8086011404
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7504366072
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6422209457
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6892130579
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8918325464
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1600368383
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6376753293
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    2006545491
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8783590563
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6454131153
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "other",
+     "reason": "Абуз триалов, список идентификаторов",
+     "proof": "https://t.me/c/2941121338/98424/1971041"
+    }
+   ]
+  },
+  {
+   "ids": [
+    491814021
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7321144760
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9031802494
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7455051759
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7608530542
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1468280213
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6303171804
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    461765925
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8581970091
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8285210024
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-11-29",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-11-29",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1871417"
+    },
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки с указанных аккаунтов",
+     "proof": "https://t.me/c/2941121338/98424/1971247"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5509689408
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-11-07",
+   "last": "2026-12-14",
+   "reports": [
+    {
+     "date": "2026-11-07",
+     "category": "sharing",
+     "reason": "Сливает подписки",
+     "proof": "https://t.me/c/2941121338/98424/1732954"
+    },
+    {
+     "date": "2026-12-14",
+     "category": "sharing",
+     "reason": "Шеринг подписки через один сервер, абуз триала",
+     "proof": "https://t.me/c/2941121338/98424/1965542"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8614241782
+   ],
+   "usernames": [
+    "madrik1"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "sharing",
+     "reason": "Указаны в шеринге, подробности не приведены",
+     "proof": "https://t.me/c/2941121338/98424/1960641"
+    }
+   ]
+  },
+  {
+   "ids": [
+    2037151494
+   ],
+   "usernames": [
+    "XabibaAaj"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "sharing",
+     "reason": "Указаны в шеринге, подробности не приведены",
+     "proof": "https://t.me/c/2941121338/98424/1960641"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9033685630
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "sharing",
+     "reason": "Указан в шеринге, аккаунт без юзернейма",
+     "proof": "https://t.me/c/2941121338/98424/1960680"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7187102158
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "sharing",
+     "reason": "Шеринг: 45 активных IP за 5 минут при лимите 3 устройства",
+     "proof": "https://t.me/c/2941121338/98424/1960826"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8683381142
+   ],
+   "usernames": [
+    "ownerratko"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "sharing",
+     "reason": "Раздача ключей подписки",
+     "proof": "https://t.me/c/2941121338/98424/1961826"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6391543250
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1961867"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "PirozokSLimonom"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1961867"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9107373476
+   ],
+   "usernames": [],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "sharing",
+     "reason": "Указан в шеринге, подробности не приведены",
+     "proof": "https://t.me/c/2941121338/98424/1961941"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "g_kast_g"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "scam",
+     "reason": "Подозрение на скам: по словам автора, нет VM 1 Гбит",
+     "proof": "https://t.me/c/2941121338/98424/1962086"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8598181518
+   ],
+   "usernames": [
+    "sotrut"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-13",
+     "category": "sharing",
+     "reason": "Срабатывание на абуз трафика, ранее пропущенное",
+     "proof": "https://t.me/c/2941121338/98424/1962693"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8865610986
+   ],
+   "usernames": [
+    "CaretASMR"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-13",
+   "reports": [
+    {
+     "date": "2026-12-05",
+     "category": "sharing",
+     "reason": "Шеринг подписки",
+     "proof": "https://t.me/c/2941121338/98424/1908977"
+    },
+    {
+     "date": "2026-12-13",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1964330"
+    }
+   ]
+  },
   {
    "ids": [
     6197825892
@@ -590,33 +3201,6 @@
   },
   {
    "ids": [
-    7011805559
-   ],
-   "usernames": [
-    "kochkodevocka"
-   ],
-   "categories": [
-    "other"
-   ],
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "reports": [
-    {
-     "date": "2026-12-08",
-     "category": "other",
-     "reason": "Накрутил рефералов, слил подписку",
-     "proof": "https://t.me/c/2941121338/98424/1931075"
-    },
-    {
-     "date": "2026-12-08",
-     "category": "other",
-     "reason": "Накрутил рефералов, слил подписку",
-     "proof": "https://t.me/c/2941121338/98424/1931078"
-    }
-   ]
-  },
-  {
-   "ids": [
     8933824856
    ],
    "usernames": [],
@@ -631,27 +3215,6 @@
      "category": "sharing",
      "reason": "Шеринг подписки, IP из разных городов",
      "proof": "https://t.me/c/2941121338/98424/1931610"
-    }
-   ]
-  },
-  {
-   "ids": [
-    7527255928
-   ],
-   "usernames": [
-    "Offline_64"
-   ],
-   "categories": [
-    "sharing"
-   ],
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "reports": [
-    {
-     "date": "2026-12-08",
-     "category": "sharing",
-     "reason": "Шеринг, более 200 IP, скриншот не сохранен",
-     "proof": "https://t.me/c/2941121338/98424/1932953"
     }
    ]
   },
@@ -1283,25 +3846,6 @@
   },
   {
    "ids": [
-    8865610986
-   ],
-   "usernames": [],
-   "categories": [
-    "sharing"
-   ],
-   "first": "2026-12-05",
-   "last": "2026-12-05",
-   "reports": [
-    {
-     "date": "2026-12-05",
-     "category": "sharing",
-     "reason": "Шеринг подписки",
-     "proof": "https://t.me/c/2941121338/98424/1908977"
-    }
-   ]
-  },
-  {
-   "ids": [
     902955977
    ],
    "usernames": [
@@ -1495,90 +4039,6 @@
      "category": "unspecified",
      "reason": "",
      "proof": "https://t.me/c/2941121338/98424/1915940"
-    }
-   ]
-  },
-  {
-   "ids": [
-    8734952704
-   ],
-   "usernames": [
-    "akyma",
-    "vermes"
-   ],
-   "categories": [
-    "fake_guarantor",
-    "other",
-    "scam"
-   ],
-   "first": "2026-09-20",
-   "last": "2026-12-05",
-   "reports": [
-    {
-     "date": "2026-09-20",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1359772"
-    },
-    {
-     "date": "2026-09-22",
-     "category": "fake_guarantor",
-     "reason": "Пыталась обмануть, выдавая себя за гаранта",
-     "proof": "https://t.me/c/2941121338/98424/1389989"
-    },
-    {
-     "date": "2026-09-22",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1390057"
-    },
-    {
-     "date": "2026-09-28",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1440778"
-    },
-    {
-     "date": "2026-10-08",
-     "category": "fake_guarantor",
-     "reason": "Скам под видом гаранта; ID аккаунтов совпадают",
-     "proof": "https://t.me/c/2941121338/98424/1522105"
-    },
-    {
-     "date": "2026-10-16",
-     "category": "scam",
-     "reason": "Скам на 600 долларов",
-     "proof": "https://t.me/c/2941121338/98424/1581614"
-    },
-    {
-     "date": "2026-11-04",
-     "category": "other",
-     "reason": "Указано восстановление аккаунта после блокировки",
-     "proof": "https://t.me/c/2941121338/98424/1704093"
-    },
-    {
-     "date": "2026-11-04",
-     "category": "fake_guarantor",
-     "reason": "Указан ID участника схемы с фейковым гарантом",
-     "proof": "https://t.me/c/2941121338/98424/1704875"
-    },
-    {
-     "date": "2026-11-08",
-     "category": "scam",
-     "reason": "Продаёт платных пользователей в бота, создал фейковую группу сделки",
-     "proof": "https://t.me/c/2941121338/98424/1739762"
-    },
-    {
-     "date": "2026-11-10",
-     "category": "fake_guarantor",
-     "reason": "Пропадает после создания группы с гарантом, удаляет переписку",
-     "proof": "https://t.me/c/2941121338/98424/1760838"
-    },
-    {
-     "date": "2026-12-05",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1908587"
     }
    ]
   },
@@ -3183,25 +5643,6 @@
    ]
   },
   {
-   "ids": [
-    8285210024
-   ],
-   "usernames": [],
-   "categories": [
-    "unspecified"
-   ],
-   "first": "2026-11-29",
-   "last": "2026-11-29",
-   "reports": [
-    {
-     "date": "2026-11-29",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1871417"
-    }
-   ]
-  },
-  {
    "ids": [],
    "usernames": [
     "cakura8642"
@@ -4135,27 +6576,6 @@
      "category": "scam",
      "reason": "Указан кошелёк скамера по сделке с TW",
      "proof": "https://t.me/c/2941121338/98424/1822091"
-    }
-   ]
-  },
-  {
-   "ids": [
-    8906564317
-   ],
-   "usernames": [
-    "flotaown"
-   ],
-   "categories": [
-    "scam"
-   ],
-   "first": "2026-11-21",
-   "last": "2026-11-21",
-   "reports": [
-    {
-     "date": "2026-11-21",
-     "category": "scam",
-     "reason": "Скам по схеме CPA-трафика",
-     "proof": "https://t.me/c/2941121338/98424/1822497"
     }
    ]
   },
@@ -5771,25 +8191,6 @@
      "category": "fake_guarantor",
      "reason": "Скам через гаранта, у гаранта имя отличается одной буквой",
      "proof": "https://t.me/c/2941121338/98424/1743482"
-    }
-   ]
-  },
-  {
-   "ids": [
-    5509689408
-   ],
-   "usernames": [],
-   "categories": [
-    "sharing"
-   ],
-   "first": "2026-11-07",
-   "last": "2026-11-07",
-   "reports": [
-    {
-     "date": "2026-11-07",
-     "category": "sharing",
-     "reason": "Сливает подписки",
-     "proof": "https://t.me/c/2941121338/98424/1732954"
     }
    ]
   },
@@ -14841,27 +17242,6 @@
      "reason": "",
      "proof": "https://t.me/c/2941121338/98424/1404546"
     },
-    {
-     "date": "2026-09-24",
-     "category": "other",
-     "reason": "Ходит по саппортам и личным сообщениям",
-     "proof": "https://t.me/c/2941121338/98424/1405072"
-    }
-   ]
-  },
-  {
-   "ids": [
-    8518106358
-   ],
-   "usernames": [
-    "whenbiosi"
-   ],
-   "categories": [
-    "other"
-   ],
-   "first": "2026-09-24",
-   "last": "2026-09-24",
-   "reports": [
     {
      "date": "2026-09-24",
      "category": "other",
