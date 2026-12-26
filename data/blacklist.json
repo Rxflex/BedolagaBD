@@ -1,7 +1,7 @@
 {
  "name": "Чёрный список сообщества Bedolaga",
  "source": "https://t.me/c/2941121338/98424",
- "updated": "2026-12-20",
+ "updated": "2026-12-26",
  "covers_from": "2026-07-31",
  "notice": "Записи — жалобы участников чата, не решение суда и не проверенный факт. Причина пересказана автоматически (LLM) по тексту жалобы, первоисточник — ссылка proof (доступна участникам чата). Ошибки и обжалование — в тот же топик.",
  "categories": {
@@ -16,8 +16,920 @@
   "other": "иное нарушение",
   "unspecified": "причина не указана (только id/ник)"
  },
- "count": 1040,
+ "count": 1074,
  "entries": [
+  {
+   "ids": [],
+   "usernames": [
+    "trastly_admin"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "reports": [
+    {
+     "date": "2026-12-26",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2034579"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "mmmmilllerrrrvpnalex"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-26",
+   "reports": [
+    {
+     "date": "2026-12-25",
+     "category": "scam",
+     "reason": "Обвинение в скаме, подробности не указаны",
+     "proof": "https://t.me/c/2941121338/98424/2033273"
+    },
+    {
+     "date": "2026-12-26",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2034576"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8449488129
+   ],
+   "usernames": [],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-26",
+   "reports": [
+    {
+     "date": "2026-12-25",
+     "category": "scam",
+     "reason": "Обвинение в скаме, подробности не указаны",
+     "proof": "https://t.me/c/2941121338/98424/2033547"
+    },
+    {
+     "date": "2026-12-25",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2033726"
+    },
+    {
+     "date": "2026-12-26",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2034583"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "serveravps_support"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-26",
+   "reports": [
+    {
+     "date": "2026-12-25",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2033724"
+    },
+    {
+     "date": "2026-12-26",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2034590"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7773810173
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "reports": [
+    {
+     "date": "2026-12-25",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2029520"
+    }
+   ]
+  },
+  {
+   "ids": [
+    518162842
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "reports": [
+    {
+     "date": "2026-12-25",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2029528"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8854832866
+   ],
+   "usernames": [],
+   "categories": [
+    "fake_guarantor"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "reports": [
+    {
+     "date": "2026-12-25",
+     "category": "fake_guarantor",
+     "reason": "Указан как фейковый гарант",
+     "proof": "https://t.me/c/2941121338/98424/2031340"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8912463413
+   ],
+   "usernames": [],
+   "categories": [
+    "spam"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "reports": [
+    {
+     "date": "2026-12-25",
+     "category": "spam",
+     "reason": "Спамит в личные сообщения",
+     "proof": "https://t.me/c/2941121338/98424/2032960"
+    },
+    {
+     "date": "2026-12-25",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2033062"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "rislanpanov"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "reports": [
+    {
+     "date": "2026-12-25",
+     "category": "scam",
+     "reason": "Обвинение в скаме, подробности не указаны",
+     "proof": "https://t.me/c/2941121338/98424/2033248"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "aroll"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "reports": [
+    {
+     "date": "2026-12-25",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2033252"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8518106358
+   ],
+   "usernames": [
+    "whenbiosi"
+   ],
+   "categories": [
+    "other",
+    "scam"
+   ],
+   "first": "2026-09-24",
+   "last": "2026-12-25",
+   "reports": [
+    {
+     "date": "2026-09-24",
+     "category": "other",
+     "reason": "Ходит по саппортам и личным сообщениям",
+     "proof": "https://t.me/c/2941121338/98424/1405072"
+    },
+    {
+     "date": "2026-12-17",
+     "category": "scam",
+     "reason": "Не передал кошелёк; мошенничество через рекламу",
+     "proof": "https://t.me/c/2941121338/98424/1982767"
+    },
+    {
+     "date": "2026-12-25",
+     "category": "other",
+     "reason": "Приложены четыре ссылки на сообщения в чате",
+     "proof": "https://t.me/c/2941121338/98424/2029346"
+    },
+    {
+     "date": "2026-12-25",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2029518"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "Kerenter"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2023718"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7739606644
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2024618"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8901086215
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2024633"
+    },
+    {
+     "date": "2026-12-24",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2024634"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7910003161
+   ],
+   "usernames": [
+    "ruslanhost"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "sharing",
+     "reason": "Упомянут в жалобе на перекупов",
+     "proof": "https://t.me/c/2941121338/98424/2024894"
+    }
+   ]
+  },
+  {
+   "ids": [
+    7599807119
+   ],
+   "usernames": [],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2025773"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "RakoraCloud_bot"
+   ],
+   "categories": [
+    "spam"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "spam",
+     "reason": "Рассылка в личные сообщения минимум 5 людям, реклама",
+     "proof": "https://t.me/c/2941121338/98424/2026252"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "Rakora_Cloud"
+   ],
+   "categories": [
+    "spam"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "spam",
+     "reason": "Рассылка в личные сообщения минимум 5 людям, реклама",
+     "proof": "https://t.me/c/2941121338/98424/2026252"
+    }
+   ]
+  },
+  {
+   "ids": [
+    6606290429
+   ],
+   "usernames": [
+    "auroradhost"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2026660"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "aurorahostbot"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2026660"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1126429207
+   ],
+   "usernames": [
+    "Alsif3r"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "reports": [
+    {
+     "date": "2026-12-24",
+     "category": "other",
+     "reason": "По словам автора, мониторит сбои в чужих группах",
+     "proof": "https://t.me/c/2941121338/98424/2028384"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "stasvarlamovv"
+   ],
+   "categories": [
+    "fake_guarantor"
+   ],
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "reports": [
+    {
+     "date": "2026-12-23",
+     "category": "fake_guarantor",
+     "reason": "Продавал IP, сделка велась через фейкового бота, группа удалена",
+     "proof": "https://t.me/c/2941121338/98424/2020273"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "alexmillervpn"
+   ],
+   "categories": [
+    "fake_guarantor"
+   ],
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "reports": [
+    {
+     "date": "2026-12-23",
+     "category": "fake_guarantor",
+     "reason": "Продавал IP, сделка велась через фейкового бота, группа удалена",
+     "proof": "https://t.me/c/2941121338/98424/2020273"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "milleralexmiller_vpn_bot"
+   ],
+   "categories": [
+    "fake_guarantor"
+   ],
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "reports": [
+    {
+     "date": "2026-12-23",
+     "category": "fake_guarantor",
+     "reason": "Продавал IP, сделка велась через фейкового бота, группа удалена",
+     "proof": "https://t.me/c/2941121338/98424/2020273"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8222790390
+   ],
+   "usernames": [],
+   "categories": [
+    "spam"
+   ],
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-12-22",
+     "category": "spam",
+     "reason": "Продавал рекламу в своих ботах, трафик оказался ботами; переписку удалил",
+     "proof": "https://t.me/c/2941121338/98424/2011890"
+    }
+   ]
+  },
+  {
+   "ids": [
+    8632943026
+   ],
+   "usernames": [],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-12-22",
+     "category": "other",
+     "reason": "Предлагал дедик, пытался продать юз за 10к, заблокировал после конфликта",
+     "proof": "https://t.me/c/2941121338/98424/2014738"
+    },
+    {
+     "date": "2026-12-22",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2014828"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "enet"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-12-22",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2014817"
+    },
+    {
+     "date": "2026-12-22",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2014820"
+    }
+   ]
+  },
+  {
+   "ids": [
+    9094886064
+   ],
+   "usernames": [
+    "lucioriginal"
+   ],
+   "categories": [
+    "spam"
+   ],
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-12-22",
+     "category": "spam",
+     "reason": "Писал по таргет-рекламе, после отказа удалил переписку и заблокировал",
+     "proof": "https://t.me/c/2941121338/98424/2015238"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "datagio_supportbot"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-12-22",
+     "category": "scam",
+     "reason": "Оплаченный сервер не создан, 599 ₽ не возвращены на баланс",
+     "proof": "https://t.me/c/2941121338/98424/2016213"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "averyanovstas"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-12-22",
+     "category": "scam",
+     "reason": "Заявлено мошенничество, подробности не указаны",
+     "proof": "https://t.me/c/2941121338/98424/2016797"
+    }
+   ]
+  },
+  {
+   "ids": [
+    885128772
+   ],
+   "usernames": [
+    "milleralexmiller"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-21",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-12-21",
+     "category": "other",
+     "reason": "Отказался от сделки через гаранта, предлагал предоплату без гаранта, прислал сгенерированный скрин",
+     "proof": "https://t.me/c/2941121338/98424/2011823"
+    },
+    {
+     "date": "2026-12-22",
+     "category": "other",
+     "reason": "Отказался от сделки через гаранта, предлагал предоплату без гаранта, прислал сгенерированный скрин",
+     "proof": "https://t.me/c/2941121338/98424/2011834"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "datagio_robot"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-12-18",
+     "category": "scam",
+     "reason": "Назван скам-ботом, подробностей нет",
+     "proof": "https://t.me/c/2941121338/98424/1989881"
+    },
+    {
+     "date": "2026-12-22",
+     "category": "scam",
+     "reason": "Оплаченный сервер не создан, 599 ₽ не возвращены на баланс",
+     "proof": "https://t.me/c/2941121338/98424/2016213"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "NN703"
+   ],
+   "categories": [
+    "unspecified"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-12-16",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1981545"
+    },
+    {
+     "date": "2026-12-22",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/2012060"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "swiftrace"
+   ],
+   "categories": [
+    "other",
+    "scam"
+   ],
+   "first": "2026-11-09",
+   "last": "2026-12-22",
+   "reports": [
+    {
+     "date": "2026-11-09",
+     "category": "other",
+     "reason": "Предупреждение о снова активном участнике, конкретики нет",
+     "proof": "https://t.me/c/2941121338/98424/1751743"
+    },
+    {
+     "date": "2026-12-22",
+     "category": "scam",
+     "reason": "Автор сообщения указывает на скам без подробностей",
+     "proof": "https://t.me/c/2941121338/98424/2016131"
+    }
+   ]
+  },
+  {
+   "ids": [
+    1665080789
+   ],
+   "usernames": [
+    "Hooly7Woody"
+   ],
+   "categories": [
+    "resale_leaks"
+   ],
+   "first": "2026-12-20",
+   "last": "2026-12-20",
+   "reports": [
+    {
+     "date": "2026-12-20",
+     "category": "resale_leaks",
+     "reason": "Продаёт чужую панель под видом своего сервиса",
+     "proof": "https://t.me/c/2941121338/98424/2001492"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "jewellzenok"
+   ],
+   "categories": [
+    "sharing"
+   ],
+   "first": "2026-12-20",
+   "last": "2026-12-20",
+   "reports": [
+    {
+     "date": "2026-12-20",
+     "category": "sharing",
+     "reason": "Указан шеринг подписки, подробности не приведены",
+     "proof": "https://t.me/c/2941121338/98424/2001954"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "DeutchSatyr"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-20",
+   "last": "2026-12-20",
+   "reports": [
+    {
+     "date": "2026-12-20",
+     "category": "other",
+     "reason": "Публикует личные данные пользователя без согласия",
+     "proof": "https://t.me/c/2941121338/98424/2004422"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "qrvdeva"
+   ],
+   "categories": [
+    "scam"
+   ],
+   "first": "2026-12-20",
+   "last": "2026-12-20",
+   "reports": [
+    {
+     "date": "2026-12-20",
+     "category": "scam",
+     "reason": "Скам по аренде, деньги не возвращает",
+     "proof": "https://t.me/c/2941121338/98424/2006097"
+    }
+   ]
+  },
+  {
+   "ids": [],
+   "usernames": [
+    "Komdigitale"
+   ],
+   "categories": [
+    "other"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-20",
+   "reports": [
+    {
+     "date": "2026-12-15",
+     "category": "other",
+     "reason": "Предлагает фейковые монеты (токены)",
+     "proof": "https://t.me/c/2941121338/98424/1971936"
+    },
+    {
+     "date": "2026-12-20",
+     "category": "other",
+     "reason": "Предлагает фейковые монеты, жалоба подтверждена",
+     "proof": "https://t.me/c/2941121338/98424/2004677"
+    }
+   ]
+  },
+  {
+   "ids": [
+    5979860592
+   ],
+   "usernames": [
+    "x5med"
+   ],
+   "categories": [
+    "bad_service",
+    "scam",
+    "spam"
+   ],
+   "first": "2026-08-05",
+   "last": "2026-12-20",
+   "reports": [
+    {
+     "date": "2026-08-05",
+     "category": "unspecified",
+     "reason": "",
+     "proof": "https://t.me/c/2941121338/98424/1047373"
+    },
+    {
+     "date": "2026-09-03",
+     "category": "scam",
+     "reason": "Упоминается в базе скамеров",
+     "proof": "https://t.me/c/2941121338/98424/1242953"
+    },
+    {
+     "date": "2026-09-05",
+     "category": "bad_service",
+     "reason": "Навязывает некачественную рекламу",
+     "proof": "https://t.me/c/2941121338/98424/1254102"
+    },
+    {
+     "date": "2026-10-11",
+     "category": "scam",
+     "reason": "Пытался выманить деньги под видом рекламы",
+     "proof": "https://t.me/c/2941121338/98424/1546247"
+    },
+    {
+     "date": "2026-11-07",
+     "category": "spam",
+     "reason": "Навязчиво предлагал рекламу в чатах",
+     "proof": "https://t.me/c/2941121338/98424/1728456"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "scam",
+     "reason": "Обвинение в скаме без подробностей",
+     "proof": "https://t.me/c/2941121338/98424/1927220"
+    },
+    {
+     "date": "2026-12-20",
+     "category": "spam",
+     "reason": "Предупреждение о предложениях рекламы, без подробностей",
+     "proof": "https://t.me/c/2941121338/98424/2004414"
+    }
+   ]
+  },
   {
    "ids": [
     9291186922
@@ -228,25 +1140,6 @@
      "category": "other",
      "reason": "Аккаунты созданы пачкой, общий HWID и IP",
      "proof": "https://t.me/c/2941121338/98424/1987773"
-    }
-   ]
-  },
-  {
-   "ids": [],
-   "usernames": [
-    "datagio_robot"
-   ],
-   "categories": [
-    "scam"
-   ],
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "reports": [
-    {
-     "date": "2026-12-18",
-     "category": "scam",
-     "reason": "Назван скам-ботом, подробностей нет",
-     "proof": "https://t.me/c/2941121338/98424/1989881"
     }
    ]
   },
@@ -702,34 +1595,6 @@
   },
   {
    "ids": [
-    8518106358
-   ],
-   "usernames": [
-    "whenbiosi"
-   ],
-   "categories": [
-    "other",
-    "scam"
-   ],
-   "first": "2026-09-24",
-   "last": "2026-12-17",
-   "reports": [
-    {
-     "date": "2026-09-24",
-     "category": "other",
-     "reason": "Ходит по саппортам и личным сообщениям",
-     "proof": "https://t.me/c/2941121338/98424/1405072"
-    },
-    {
-     "date": "2026-12-17",
-     "category": "scam",
-     "reason": "Не передал кошелёк; мошенничество через рекламу",
-     "proof": "https://t.me/c/2941121338/98424/1982767"
-    }
-   ]
-  },
-  {
-   "ids": [
     7521097790
    ],
    "usernames": [],
@@ -790,25 +1655,6 @@
     8760820565
    ],
    "usernames": [],
-   "categories": [
-    "unspecified"
-   ],
-   "first": "2026-12-16",
-   "last": "2026-12-16",
-   "reports": [
-    {
-     "date": "2026-12-16",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1981545"
-    }
-   ]
-  },
-  {
-   "ids": [],
-   "usernames": [
-    "NN703"
-   ],
    "categories": [
     "unspecified"
    ],
@@ -991,25 +1837,6 @@
      "category": "sharing",
      "reason": "Триал 7 дней, шеринг; сработал антифрод: несколько аккаунтов зарегистрированы с одного IP в одно время",
      "proof": "https://t.me/c/2941121338/98424/1980409"
-    }
-   ]
-  },
-  {
-   "ids": [],
-   "usernames": [
-    "Komdigitale"
-   ],
-   "categories": [
-    "other"
-   ],
-   "first": "2026-12-15",
-   "last": "2026-12-15",
-   "reports": [
-    {
-     "date": "2026-12-15",
-     "category": "other",
-     "reason": "Предлагает фейковые монеты (токены)",
-     "proof": "https://t.me/c/2941121338/98424/1971936"
     }
    ]
   },
@@ -3738,59 +4565,6 @@
      "category": "sharing",
      "reason": "Около 1к подключений с уникальных IP",
      "proof": "https://t.me/c/2941121338/98424/1923020"
-    }
-   ]
-  },
-  {
-   "ids": [
-    5979860592
-   ],
-   "usernames": [
-    "x5med"
-   ],
-   "categories": [
-    "bad_service",
-    "scam",
-    "spam"
-   ],
-   "first": "2026-08-05",
-   "last": "2026-12-07",
-   "reports": [
-    {
-     "date": "2026-08-05",
-     "category": "unspecified",
-     "reason": "",
-     "proof": "https://t.me/c/2941121338/98424/1047373"
-    },
-    {
-     "date": "2026-09-03",
-     "category": "scam",
-     "reason": "Упоминается в базе скамеров",
-     "proof": "https://t.me/c/2941121338/98424/1242953"
-    },
-    {
-     "date": "2026-09-05",
-     "category": "bad_service",
-     "reason": "Навязывает некачественную рекламу",
-     "proof": "https://t.me/c/2941121338/98424/1254102"
-    },
-    {
-     "date": "2026-10-11",
-     "category": "scam",
-     "reason": "Пытался выманить деньги под видом рекламы",
-     "proof": "https://t.me/c/2941121338/98424/1546247"
-    },
-    {
-     "date": "2026-11-07",
-     "category": "spam",
-     "reason": "Навязчиво предлагал рекламу в чатах",
-     "proof": "https://t.me/c/2941121338/98424/1728456"
-    },
-    {
-     "date": "2026-12-07",
-     "category": "scam",
-     "reason": "Обвинение в скаме без подробностей",
-     "proof": "https://t.me/c/2941121338/98424/1927220"
     }
    ]
   },
@@ -8226,25 +9000,6 @@
      "category": "other",
      "reason": "Назван сомнительным персонажем, причина не указана",
      "proof": "https://t.me/c/2941121338/98424/1748735"
-    }
-   ]
-  },
-  {
-   "ids": [],
-   "usernames": [
-    "swiftrace"
-   ],
-   "categories": [
-    "other"
-   ],
-   "first": "2026-11-09",
-   "last": "2026-11-09",
-   "reports": [
-    {
-     "date": "2026-11-09",
-     "category": "other",
-     "reason": "Предупреждение о снова активном участнике, конкретики нет",
-     "proof": "https://t.me/c/2941121338/98424/1751743"
     }
    ]
   },
